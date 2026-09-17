@@ -1,0 +1,16 @@
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-zTphe975TzSAusQeO0Svs0
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/springboard/modal_bridge_probe.py
+└── 🔨 Created function probe.
+RUN_DIRECTORY=/home/ai-conceptions/workspace/springboard/runs/bridge_probe/20260917T124618218432Z
+TREE_BANK {"trees": 400, "finite": true, "rf_mean": 1.345376315, "extra_mean": 1.36657227, "std": 0.7707256561572554}
+BRIDGE_CALL {"example": ["12", "34", "7"], "logits_shape": [1, 10, 15], "finite": true, "rms": 5.2348175048828125, "answer_argmax_ids": [2, 2], "expected_answer_ids": [2, 13]}
+BRIDGE_CALL {"example": ["123", "456", "97"], "logits_shape": [1, 14, 15], "finite": true, "rms": 5.215770244598389, "answer_argmax_ids": [2, 2, 2], "expected_answer_ids": [2, 2, 13]}
+BRIDGE_CALL {"example": ["7", "8", "13"], "logits_shape": [1, 9, 15], "finite": true, "rms": 5.223703384399414, "answer_argmax_ids": [2, 2], "expected_answer_ids": [4, 13]}
+RESULT_STATUS=EXECUTED
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-zTphe975TzSAusQeO0Svs0
+EXIT_CODE=0

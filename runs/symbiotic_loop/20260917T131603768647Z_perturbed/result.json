@@ -1,0 +1,99 @@
+{
+  "run_id": "610c8c22ff59464792e06b0f3c85f932",
+  "condition": "perturbed",
+  "status": "EXECUTED",
+  "system_status": "INCOMPLETE_SYSTEM",
+  "remote_directory": "/evidence/telemetry/springboard/symbiotic_loop/610c8c22ff59464792e06b0f3c85f932",
+  "steps": [
+    {
+      "step": 0,
+      "tph": {
+        "checkpoint": "/weights/tph/PTH_Models/tph_model_k8s_20250804_193056.pth",
+        "logits_shape": [
+          156,
+          8,
+          1000
+        ],
+        "speech_calls": [
+          "folder_layers.3.speech_module",
+          "folder_layers.4.speech_module"
+        ],
+        "speech_feedback": false
+      },
+      "native_widths": {
+        "bridge": 15,
+        "tph": 1000
+      },
+      "tree_calls": 62400,
+      "state_delta_rms": 0.31096053325307565,
+      "site_mean_std": 0.09900014706395997,
+      "clipped_fraction": 0.0,
+      "bridge_logits_rms": 5.399100184065411,
+      "mean_abs_message": 0.19410535240384613
+    },
+    {
+      "step": 1,
+      "tph": {
+        "checkpoint": "/weights/tph/PTH_Models/tph_model_k8s_20250804_193057.pth",
+        "logits_shape": [
+          156,
+          8,
+          1000
+        ],
+        "speech_calls": [
+          "folder_layers.3.speech_module",
+          "folder_layers.4.speech_module"
+        ],
+        "speech_feedback": false
+      },
+      "native_widths": {
+        "bridge": 15,
+        "tph": 1000
+      },
+      "tree_calls": 62400,
+      "state_delta_rms": 0.4539505930529058,
+      "site_mean_std": 0.14561862131806408,
+      "clipped_fraction": 0.0,
+      "bridge_logits_rms": 5.4093391832492275,
+      "mean_abs_message": 0.23791027160256406
+    },
+    {
+      "step": 2,
+      "tph": {
+        "checkpoint": "/weights/tph/PTH_Models/tph_model_k8s_20250804_193058.pth",
+        "logits_shape": [
+          156,
+          8,
+          1000
+        ],
+        "speech_calls": [
+          "folder_layers.3.speech_module",
+          "folder_layers.4.speech_module"
+        ],
+        "speech_feedback": false
+      },
+      "native_widths": {
+        "bridge": 15,
+        "tph": 1000
+      },
+      "tree_calls": 62400,
+      "state_delta_rms": 0.6114578192649244,
+      "site_mean_std": 0.1492129231896175,
+      "clipped_fraction": 0.0,
+      "bridge_logits_rms": 5.425223092672936,
+      "mean_abs_message": 0.29543206083333334
+    }
+  ],
+  "sites": 156,
+  "steps_planned": 3,
+  "limitations": [
+    "Experimental numerical connectors, not recovered architecture",
+    "Three TPH checkpoints only; filename schedule semantics unverified",
+    "One bridge, no duplicated backbones or mesh",
+    "Speech executed by TPH but not fed back",
+    "Saved bridge coordinates; no state-to-coordinate projection",
+    "Clipping is imposed by the coordinator, not model stability"
+  ],
+  "elapsed_s": 11.853778512,
+  "tph_discovered": 1667
+}

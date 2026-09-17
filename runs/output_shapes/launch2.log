@@ -1,0 +1,14 @@
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-uHsvYMPC05OVoZ4ioywhBP
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/springboard/modal_output_shapes.py
+├── 🔨 Created mount PythonPackage:modal_symbiotic_loop
+└── 🔨 Created function measure.
+RUN_DIRECTORY=/home/ai-conceptions/workspace/springboard/runs/output_shapes/20260917T131315831625Z
+BRIDGE_SHAPE {"shape": [1, 7, 15], "width": 15, "finite": true, "dtype": "torch.float32"}
+{"bridge": {"shape": [1, 7, 15], "width": 15, "finite": true, "dtype": "torch.float32"}, "tph": {"checkpoint": "/weights/tph/PTH_Models/tph_model_k8s_20250804_193056.pth", "shape": [1, 8, 1000], "width": 1000, "finite": true, "input_vocab": 1000, "missing": ["temporal_weights"], "dtype": "torch.float32"}}
+TPH_SHAPE {"checkpoint": "/weights/tph/PTH_Models/tph_model_k8s_20250804_193056.pth", "shape": [1, 8, 1000], "width": 1000, "finite": true, "input_vocab": 1000, "missing": ["temporal_weights"], "dtype": "torch.float32"}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-uHsvYMPC05OVoZ4ioywhBP

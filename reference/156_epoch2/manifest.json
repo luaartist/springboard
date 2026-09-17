@@ -1,0 +1,6 @@
+{
+  "entry_class": "model.QuantumSeq2SeqSubmission",
+  "output_base": 10,
+  "model_description": "Digit-level Seq2Seq Transformer model using Rotary Position Embeddings.",
+  "training_description": "Trained on auto-regressive digit sequence completion with self-pacing length curriculum."
+}

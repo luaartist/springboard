@@ -1,0 +1,18 @@
+{
+  "status": "FAILED",
+  "stage": "construct",
+  "bridge_calls": [],
+  "tree_bank": {
+    "trees": 400,
+    "finite": true,
+    "rf_mean": 1.345376315,
+    "extra_mean": 1.36657227,
+    "std": 0.7707256561572554
+  },
+  "coords_shape": [
+    100,
+    5
+  ],
+  "error": "invalid literal for int() with base 10: 'attn'",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/modal_bridge_probe.py\", line 55, in probe\n    layers = sorted({int(k.split('.')[2]) for k in base if k.startswith('blocks.')})\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/modal_bridge_probe.py\", line 55, in <setcomp>\n    layers = sorted({int(k.split('.')[2]) for k in base if k.startswith('blocks.')})\n                     ^^^^^^^^^^^^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'attn'\n"
+}

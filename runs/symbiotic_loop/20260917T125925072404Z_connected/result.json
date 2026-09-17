@@ -1,0 +1,11 @@
+{
+  "condition": "connected",
+  "alpha": 0.5,
+  "status": "FAILED",
+  "steps": [],
+  "sites": 156,
+  "steps_planned": 3,
+  "error": "operands could not be broadcast together with shapes (156,15) (1,16) ",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/modal_symbiotic_loop.py\", line 219, in run_loop\n    Z_next, messages = dynamics_step(Z, proj, alpha, bridge_vec,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/modal_symbiotic_loop.py\", line 62, in dynamics_step\n    Z_next = Z + messages[:, None] + bridge_vec[None, :] + tph_vec[None, :]\n             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~\nValueError: operands could not be broadcast together with shapes (156,15) (1,16) \n",
+  "elapsed_s": 5.158488329
+}

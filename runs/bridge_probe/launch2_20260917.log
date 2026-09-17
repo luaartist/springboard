@@ -1,0 +1,19 @@
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-CIiAV6PY51xqRyYUDxcfqz
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/springboard/modal_bridge_probe.py
+└── 🔨 Created function probe.
+RUN_DIRECTORY=/home/ai-conceptions/workspace/springboard/runs/bridge_probe/20260917T124312029313Z
+TREE_BANK {"trees": 400, "finite": true, "rf_mean": 1.345376315, "extra_mean": 1.36657227, "std": 0.7707256561572554}
+Traceback (most recent call last):
+  File "/root/modal_bridge_probe.py", line 61, in probe
+    torch.empty_like(base['position_embedding'], device='meta'))
+                     ~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'position_embedding'
+
+RESULT_STATUS=FAILED
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-CIiAV6PY51xqRyYUDxcfqz
+EXIT_CODE=0

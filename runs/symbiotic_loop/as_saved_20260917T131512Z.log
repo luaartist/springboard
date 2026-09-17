@@ -1,0 +1,14 @@
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-3hDd8HhkuMRfHUrUPHliOy
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/springboard/modal_symbiotic_loop.py
+└── 🔨 Created function run_loop.
+RUN_DIRECTORY=/home/ai-conceptions/workspace/springboard/runs/symbiotic_loop/20260917T131515024272Z_connected
+STEP {"step": 0, "tph": {"checkpoint": "/weights/tph/PTH_Models/tph_model_k8s_20250804_193056.pth", "logits_shape": [156, 8, 1000], "speech_calls": ["folder_layers.3.speech_module", "folder_layers.4.speech_module"], "speech_feedback": false}, "native_widths": {"bridge": 15, "tph": 1000}, "tree_calls": 62400, "state_delta_rms": 0.31096053325307565, "site_mean_std": 0.09900014706395997, "clipped_fraction": 0.0, "bridge_logits_rms": 5.399100184065411, "mean_abs_message": 0.19410535240384613}
+STEP {"step": 1, "tph": {"checkpoint": "/weights/tph/PTH_Models/tph_model_k8s_20250804_193057.pth", "logits_shape": [156, 8, 1000], "speech_calls": ["folder_layers.3.speech_module", "folder_layers.4.speech_module"], "speech_feedback": false}, "native_widths": {"bridge": 15, "tph": 1000}, "tree_calls": 62400, "state_delta_rms": 0.45393502400343627, "site_mean_std": 0.14562104242175714, "clipped_fraction": 0.0, "bridge_logits_rms": 5.4093391832492275, "mean_abs_message": 0.23789510150641022}
+RESULT_STATUS=EXECUTED
+Stopping app - local entrypoint completed.
+STEP {"step": 2, "tph": {"checkpoint": "/weights/tph/PTH_Models/tph_model_k8s_20250804_193058.pth", "logits_shape": [156, 8, 1000], "speech_calls": ["folder_layers.3.speech_module", "folder_layers.4.speech_module"], "speech_feedback": false}, "native_widths": {"bridge": 15, "tph": 1000}, "tree_calls": 62400, "state_delta_rms": 0.6115198393913428, "site_mean_std": 0.14921143794710892, "clipped_fraction": 0.0, "bridge_logits_rms": 5.425223092672936, "mean_abs_message": 0.2954913621474359}
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-3hDd8HhkuMRfHUrUPHliOy

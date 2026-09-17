@@ -1,0 +1,21 @@
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-rG08Q3iN9VWH4yHE0DEEp9
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/springboard/modal_symbiotic_loop.py
+└── 🔨 Created function run_loop.
+RUN_DIRECTORY=/home/ai-conceptions/workspace/springboard/runs/symbiotic_loop/20260917T125456260481Z_connected
+RESULT_STATUS=FAILED
+Traceback (most recent call last):
+  File "/root/modal_symbiotic_loop.py", line 219, in run_loop
+    Z_next, messages = dynamics_step(Z, proj, alpha, bridge_vec,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_symbiotic_loop.py", line 62, in dynamics_step
+    Z_next = Z + messages[:, None] + bridge_vec[None, :] + tph_vec[None, :]
+             ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (156,16) (1,15) 
+
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-rG08Q3iN9VWH4yHE0DEEp9
+EXIT_CODE=0

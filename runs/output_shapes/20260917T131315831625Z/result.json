@@ -1,0 +1,27 @@
+{
+  "bridge": {
+    "shape": [
+      1,
+      7,
+      15
+    ],
+    "width": 15,
+    "finite": true,
+    "dtype": "torch.float32"
+  },
+  "tph": {
+    "checkpoint": "/weights/tph/PTH_Models/tph_model_k8s_20250804_193056.pth",
+    "shape": [
+      1,
+      8,
+      1000
+    ],
+    "width": 1000,
+    "finite": true,
+    "input_vocab": 1000,
+    "missing": [
+      "temporal_weights"
+    ],
+    "dtype": "torch.float32"
+  }
+}

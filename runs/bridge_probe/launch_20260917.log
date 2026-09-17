@@ -1,0 +1,22 @@
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-qjF7xgQxgC9M4exgO6uzq9
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/springboard/modal_bridge_probe.py
+└── 🔨 Created function probe.
+RUN_DIRECTORY=/home/ai-conceptions/workspace/springboard/runs/bridge_probe/20260917T124212534429Z
+TREE_BANK {"trees": 400, "finite": true, "rf_mean": 1.345376315, "extra_mean": 1.36657227, "std": 0.7707256561572554}
+RESULT_STATUS=FAILED
+Traceback (most recent call last):
+  File "/root/modal_bridge_probe.py", line 55, in probe
+    layers = sorted({int(k.split('.')[2]) for k in base if k.startswith('blocks.')})
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_bridge_probe.py", line 55, in <setcomp>
+    layers = sorted({int(k.split('.')[2]) for k in base if k.startswith('blocks.')})
+                     ^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'attn'
+
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-qjF7xgQxgC9M4exgO6uzq9
+EXIT_CODE=0

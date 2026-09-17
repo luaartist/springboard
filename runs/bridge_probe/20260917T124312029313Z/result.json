@@ -1,0 +1,18 @@
+{
+  "status": "FAILED",
+  "stage": "construct",
+  "bridge_calls": [],
+  "tree_bank": {
+    "trees": 400,
+    "finite": true,
+    "rf_mean": 1.345376315,
+    "extra_mean": 1.36657227,
+    "std": 0.7707256561572554
+  },
+  "coords_shape": [
+    100,
+    5
+  ],
+  "error": "'position_embedding'",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/modal_bridge_probe.py\", line 61, in probe\n    torch.empty_like(base['position_embedding'], device='meta'))\n                     ~~~~^^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'position_embedding'\n"
+}
