@@ -125,3 +125,21 @@ Next: specify E/P/Phi and two-site acceptance criteria before implementation.
 No model changes/execution, cloud jobs, uploads or GitHub pushes.
 Existing performance/physics claims in architecture notes are not validated by this map.
 Documentation validation and the map commit are reported in the task handoff.
+
+## Callable full-model status — 2026-09-17
+
+The map is a design, not a callable assembly; no single local entry point currently fires
+trees + TPH + Epoch2 + speech together. Callable today: the 400-tree harness only.
+Research basis found: torchlean4physics_128_study/results/epoch2_tph_coupled_layer_trace_tph_npy.json
+records a real [1,1536] Epoch2+TPH+NPY coupled smoke pass (1536 = 6 x 256 adapter), and
+epoch2_tph_behavior_probe_tph.json records baseline-vs-coupled behavior (top-k overlap 8/10,
+logit cosine 0.9961), explicitly labeled "not trained production fusion".
+Registry check this date: TPH_Basis_v001.safetensors present (17,035,980 bytes);
+Model_5/ and Model_4/ directories exist but contain no safetensors; quantum-mesh/instances/
+instance_000 NPY path missing at its documented root. The Epoch2/speech coupling therefore
+cannot fire locally until those artifacts are restored (candidates: Modal volumes Epoch_2 /
+156_epoch2, EEG_COMPETITION_BACKUP* archives, 01_Weights).
+No inspected source connects the 400-tree ensemble to the Epoch2/TPH/speech stack; wiring
+them is a PROPOSED adapter task subject to the same controls as the two-site experiment.
+FALSIFICATION_DEFINITIVE.json (2026-06-08) already falsifies particle-physics claims for
+that speech model; it remains usable as a coupling component, not as physics evidence.
