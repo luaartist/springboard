@@ -1,0 +1,6 @@
+  File "/home/ai-conceptions/workspace/springboard/crossfire_harness.py", line 68
+    *K]
+      ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '{' on line 62
+
+exit_code=1

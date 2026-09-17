@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "checks": {
+    "expected_tree_counts": true,
+    "all_outputs_finite": true,
+    "identical_aliases_match_exactly": true,
+    "deterministic_repeat": true
+  },
+  "tree_counts": {
+    "all_trees": 400,
+    "all_trees_copy": 400,
+    "rf_branch": 200,
+    "extra_branch": 200
+  },
+  "changed_tree_outputs": {
+    "all_trees": 79,
+    "all_trees_copy": 79,
+    "rf_branch": 64,
+    "extra_branch": 15
+  },
+  "run_json": "/home/ai-conceptions/workspace/springboard/runs/run_20260917T060542Z_seed7_perturb_f4.json",
+  "full_console_log": "/home/ai-conceptions/workspace/springboard/evidence/harness-final-20260917T060534675204Z.log",
+  "scope": "Synthetic execution and consistency only; not EEG accuracy or consciousness."
+}

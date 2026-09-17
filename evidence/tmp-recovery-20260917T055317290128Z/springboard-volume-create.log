@@ -1,0 +1,9 @@
+Created Volume 'springboard-400-trees' in environment ''. 
+
+Code example:
+
+                                                                                                           
+@app.function(volumes={"/my_vol": modal.Volume.from_name("springboard-400-trees")})                        
+def some_func():                                                                                           
+    os.listdir("/my_vol")                                                                                  
+                                                                                                           

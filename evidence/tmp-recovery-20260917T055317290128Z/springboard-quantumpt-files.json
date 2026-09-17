@@ -1,0 +1,92 @@
+[
+  {
+    "filename": "checkpoints/quantum_best.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_epoch_2.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_epoch_3.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_epoch_4.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_100.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_1000.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_1100.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_200.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_300.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_400.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_500.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_600.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_700.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_800.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  },
+  {
+    "filename": "checkpoints/quantum_step_900.pt",
+    "type": "file",
+    "created_modified": "2026-08-23 05:58 EDT",
+    "size": "782.3 MiB"
+  }
+]

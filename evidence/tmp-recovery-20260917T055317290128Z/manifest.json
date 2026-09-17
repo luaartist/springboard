@@ -1,0 +1,143 @@
+{
+  "operation": "copy; originals retained",
+  "files": [
+    {
+      "source": "/tmp/springboard-copy-check.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-copy-check.json",
+      "bytes": 227,
+      "sha256": "0113b03c62de57204e2b92413b7955028f0ebc2015f1c98dba5b91eda577e7a1"
+    },
+    {
+      "source": "/tmp/springboard-current-apps.err",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-current-apps.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/tmp/springboard-current-apps.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-current-apps.json",
+      "bytes": 1025,
+      "sha256": "4aba4ca2571f755472d5a734ed0f93b24bbdce47f9be557d1bf3035e6c033301"
+    },
+    {
+      "source": "/tmp/springboard-modal-apps.err",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-modal-apps.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/tmp/springboard-modal-apps.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-modal-apps.json",
+      "bytes": 1025,
+      "sha256": "4aba4ca2571f755472d5a734ed0f93b24bbdce47f9be557d1bf3035e6c033301"
+    },
+    {
+      "source": "/tmp/springboard-modal-volumes.err",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-modal-volumes.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/tmp/springboard-modal-volumes.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-modal-volumes.json",
+      "bytes": 1328,
+      "sha256": "cd135ff69d57a387079b4be96b8bcd4bceb27991cb1d3b88b024188e1b77d303"
+    },
+    {
+      "source": "/tmp/springboard-playwright-check.log",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-playwright-check.log",
+      "bytes": 2049,
+      "sha256": "cbecf0dac17c6700dc53a82e7af9055debeb92a82f542465a169ab75caae305c"
+    },
+    {
+      "source": "/tmp/springboard-playwright-http.log",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-playwright-http.log",
+      "bytes": 362,
+      "sha256": "c7bdfa6e07483708ddfcbca9d46d703bffef2321c80f5765e8926e88f43d9009"
+    },
+    {
+      "source": "/tmp/springboard-quantumpt-files.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-quantumpt-files.json",
+      "bytes": 2278,
+      "sha256": "11dfbd803ea4f65e9435855bd974f17a1a04c6786ec2e3e9297f555546adb3dd"
+    },
+    {
+      "source": "/tmp/springboard-quantumpt.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-quantumpt.json",
+      "bytes": 256,
+      "sha256": "ca33df8b396d7b34d8647e6033f7f218ae6f5c7e5a72b2bfd2e3a258c1090728"
+    },
+    {
+      "source": "/tmp/springboard-reference-search.err",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-reference-search.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/tmp/springboard-reference-search.log",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-reference-search.log",
+      "bytes": 3050,
+      "sha256": "4ea6a63a83cc8fd408205e07d0b59b3ca14153cab2dee905e97e73a34f9f5cd1"
+    },
+    {
+      "source": "/tmp/springboard-test-search.err",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-test-search.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/tmp/springboard-test-search.txt",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-test-search.txt",
+      "bytes": 2110,
+      "sha256": "c1d2c00ad94920b9d70ddd4c116ca929af931b0d44b290769752bde89508337e"
+    },
+    {
+      "source": "/tmp/springboard-tph-files.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-tph-files.json",
+      "bytes": 137271,
+      "sha256": "780a7d8729cf0399d4add3212f8c99623a2901538b6dc14b6d5d5715de59c73e"
+    },
+    {
+      "source": "/tmp/springboard-tph-models.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-tph-models.json",
+      "bytes": 131,
+      "sha256": "f52cc8c41e049ed39975b87fab4631e8bfa2d413a22214e0b18d721d90661fb6"
+    },
+    {
+      "source": "/tmp/springboard-tph156.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-tph156.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "source": "/tmp/springboard-tph1667-files.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-tph1667-files.json",
+      "bytes": 273391,
+      "sha256": "91f4cadc25e7efc54298f130c56c499f3ecb6359a36505bb382e8968200caa08"
+    },
+    {
+      "source": "/tmp/springboard-tph1667.json",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-tph1667.json",
+      "bytes": 255,
+      "sha256": "1b42c5565f3ad193e0aa82604f0a8d83412337a12cd34bcd425df36b464b7c2d"
+    },
+    {
+      "source": "/tmp/springboard-tree-smoke.log",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-tree-smoke.log",
+      "bytes": 236,
+      "sha256": "8738a62e8d156851af0aef20d666a254c45605ed5e5679b099318f36c66fb820"
+    },
+    {
+      "source": "/tmp/springboard-volume-create.log",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-volume-create.log",
+      "bytes": 615,
+      "sha256": "18d1aef1749bf1fe0d4f89ae526b605aeaef3f9276400819a8ab8f3991100701"
+    },
+    {
+      "source": "/tmp/springboard-volume-upload.log",
+      "copy": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/springboard-volume-upload.log",
+      "bytes": 120,
+      "sha256": "923d184be300394f569af2f58b8fb6acb706f368c34d3c14c8a9c576c4cfd735"
+    }
+  ]
+}

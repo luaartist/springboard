@@ -1,0 +1,42 @@
+[
+  {
+    "app_id": "ap-eF3RZWwUeSiNxzcpp79nvk",
+    "description": "physics-folding",
+    "state": "deployed",
+    "tasks": "0",
+    "created_at": "2026-08-04 21:41:24-04:00",
+    "stopped_at": null
+  },
+  {
+    "app_id": "ap-7p5o6mwR1FZfOqqM80c97T",
+    "description": "Quantum-Swarm-Heavy-Deploy",
+    "state": "deployed",
+    "tasks": "0",
+    "created_at": "2026-08-04 22:03:57-04:00",
+    "stopped_at": null
+  },
+  {
+    "app_id": "ap-xgcwMw8oYkuNGD1LmTUpLS",
+    "description": "vessel-mcp-server",
+    "state": "deployed",
+    "tasks": "0",
+    "created_at": "2026-09-03 19:39:57-04:00",
+    "stopped_at": null
+  },
+  {
+    "app_id": "ap-P7dp6zUCXKpGgdKyT4UAj1",
+    "description": "vscode-dev",
+    "state": "deployed",
+    "tasks": "0",
+    "created_at": "2026-09-06 23:54:56-04:00",
+    "stopped_at": null
+  },
+  {
+    "app_id": "ap-fNmpaEanSepmTe22o4Tm0S",
+    "description": "vessel-inspect",
+    "state": "deployed",
+    "tasks": "0",
+    "created_at": "2026-09-08 11:33:00-04:00",
+    "stopped_at": null
+  }
+]

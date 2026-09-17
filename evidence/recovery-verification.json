@@ -1,0 +1,24 @@
+{
+  "recovered_evidence": [
+    {
+      "manifest": "/home/ai-conceptions/workspace/springboard/evidence/tmp-recovery-20260917T055317290128Z/manifest.json",
+      "files": 23,
+      "failures": []
+    }
+  ],
+  "known_validation_paths": [
+    {
+      "path": "/home/ai-conceptions/workspace/HBN_EEG_Dataset/processed_ccd_data",
+      "exists": false
+    },
+    {
+      "path": "/home/ai-conceptions/workspace/HBN_EEG_Dataset/ccd_labels.csv",
+      "exists": false
+    }
+  ],
+  "harness_syntax": {
+    "status": "FAIL",
+    "line": 68,
+    "error": "closing parenthesis ']' does not match opening parenthesis '{' on line 62"
+  }
+}

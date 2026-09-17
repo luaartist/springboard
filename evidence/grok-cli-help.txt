@@ -1,0 +1,16 @@
+🚀 Grok CLI - Enterprise-grade CLI configuration via dual YAMLs
+
+Usage:
+  grok-cli [options]
+
+Options:
+  --config, -c        Load config.yaml for runtime options
+  --development, -d   Load development.yaml for safe experimentation
+  --help, -h          Show this help message
+
+Configuration Files:
+  config.yaml         Production configuration (polite mode)
+  development.yaml    Development configuration (experimental mode)
+  agent-instructions.yaml  Template for both configurations
+
+🍍 Safe word: 'pineapple' - Use wisely

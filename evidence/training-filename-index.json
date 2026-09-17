@@ -1,0 +1,198 @@
+[
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/training_log.txt",
+    "bytes": 2265
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/grok_heavy_cli_integration.py",
+    "bytes": 10862
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/S3_TRAINING_GUIDE.md",
+    "bytes": 5141
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/convert_rank3_to_torchscript.py",
+    "bytes": 11213
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/EEG_2025_Training_Colab.ipynb",
+    "bytes": 17621
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/setup_gcp_training_vm_s3.sh",
+    "bytes": 7043
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/run_quantum_eeg_training.sh",
+    "bytes": 4865
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/find_quantum_features_consultation_results.txt",
+    "bytes": 14702
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/local_training_output.log",
+    "bytes": 5912
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/GCP_TRAINING_GUIDE.md",
+    "bytes": 6000
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/setup_vm_training.sh",
+    "bytes": 2276
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/setup_gcp_training_vm.sh",
+    "bytes": 5711
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/training_log.txt",
+    "bytes": 2554
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/submission_rank3_nonTS.zip",
+    "bytes": 37329021
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/find_quantum_features_implementation.wl",
+    "bytes": 4756
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/COMPLETE_PACKAGE/feature_utils.py",
+    "bytes": 1653
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/Validation_Folder/validation_features.json",
+    "bytes": 28338
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/competition_gui/grok_response.md",
+    "bytes": 3590
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/competition_gui/grok_cli_bugs copy.md",
+    "bytes": 3181
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/competition_gui/grok_errors_2.md",
+    "bytes": 2823
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/competition_gui/grok_cli_bugs.md",
+    "bytes": 3181
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/PLUGIN_INTEGRATION/training_data.json",
+    "bytes": 54
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/TPH_729_Models/tph_729d_ensemble.py",
+    "bytes": 6293
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/Qdrant_Research_Package/grok_fast_1_embedding_server.py",
+    "bytes": 25988
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/bled112_modules_standalone/grok_response.md",
+    "bytes": 3590
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/bled112_modules_standalone/grok_cli_bugs copy.md",
+    "bytes": 3181
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/bled112_modules_standalone/grok_errors_2.md",
+    "bytes": 2823
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/EEG_Competition/bled112_modules_standalone/grok_cli_bugs.md",
+    "bytes": 3181
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/COMPLETE_PACKAGE/bled112_modules_standalone/grok_response.md",
+    "bytes": 3590
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/COMPLETE_PACKAGE/bled112_modules_standalone/grok_cli_bugs copy.md",
+    "bytes": 3181
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/COMPLETE_PACKAGE/bled112_modules_standalone/grok_errors_2.md",
+    "bytes": 2823
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/COMPLETE_PACKAGE/bled112_modules_standalone/grok_cli_bugs.md",
+    "bytes": 3181
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/000_EEG_CLI/codabench_processed/neurogpt_validated_codabench/feature_extractor.py",
+    "bytes": 16685
+  },
+  {
+    "root": "/home/ai-conceptions/workspace/000_EEG_CLI",
+    "directories_scanned": 92,
+    "pending_at_limit": 0,
+    "max_depth": 2
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/Quantum Simulation Advances Standard Model - Grok.pdf",
+    "bytes": 120316
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/ibm_quantum_sqlquantum_demo/bigdata_test_output_1759400072.txt",
+    "bytes": 0
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/ibm_quantum_replication_oct2025/GROK_ANALYSIS_INTEGRATED.md",
+    "bytes": 12702
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/ibm_quantum_replication_oct2025/lhc_differential_extraction.png",
+    "bytes": 225810
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/ibm_quantum_replication_oct2025/EXTRACT_MASS_CALIBRATION.py",
+    "bytes": 4588
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/ibm_quantum_replication_oct2025/extracted_signal_reverse_rendering.json",
+    "bytes": 839
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/ibm_quantum_replication_oct2025/Grok_Response.md",
+    "bytes": 4987
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/Kappa_Derivation_Isabelle_Project/GROK_SEARCH_RESULTS.md",
+    "bytes": 5170
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/Kappa_Derivation_Isabelle_Project/GROK_SEARCH_STATUS.md",
+    "bytes": 2098
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/Kappa_Derivation_Isabelle_Project/RAW_GROK_SEARCH_RESULTS.md",
+    "bytes": 32037
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/Kappa_Derivation_Isabelle_Project/PARALLEL_GROK_AGENTS.md",
+    "bytes": 5005
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/00_MUTAGEN_GANK_CHALLENGE_1/full_training_2187forests.log",
+    "bytes": 3582
+  },
+  {
+    "path": "/home/ai-conceptions/workspace/Inbox_For_Wallace/00_Grok_Heavy_Responses/Response_A_from_Grok.md",
+    "bytes": 15996
+  },
+  {
+    "root": "/home/ai-conceptions/workspace/Inbox_For_Wallace",
+    "directories_scanned": 120,
+    "pending_at_limit": 696,
+    "max_depth": 2
+  }
+]

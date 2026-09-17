@@ -1,0 +1,6 @@
+{
+  "all_trees": {"families": ["randomforest", "extratrees"]},
+  "all_trees_copy": {"families": ["randomforest", "extratrees"]},
+  "rf_branch": {"families": ["randomforest"]},
+  "extra_branch": {"families": ["extratrees"]}
+}

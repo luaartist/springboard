@@ -1,0 +1,7 @@
+Importing /home/ai-conceptions/workspace/springboard/models/grok_400_trees.py
+Import completed
+randomforest_tree0: 1.572207
+extratrees_tree199: 1.551172
+PASS: both trees returned finite numbers for 100 zero-valued features
+
+exit_code=0

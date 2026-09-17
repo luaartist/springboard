@@ -1,0 +1,15 @@
+/home/ai-conceptions/workspace/YM_Formalization/00_PLANNING/Pre-Planning_and_Staging_and_Document_Building/grok_master_testing.txt
+/home/ai-conceptions/workspace/vessel-production/Prologue/vliw_submission_1314/VLIW_OPTIMIZATION/docs/Pre-Planning_and_Staging_and_Document_Building/grok_master_testing.txt
+/home/ai-conceptions/workspace/Rocm_Project/torchvision_v019/torchvision/models/_meta.py
+/home/ai-conceptions/workspace/Rocm_Project/torchvision/torchvision/models/_meta.py
+/home/ai-conceptions/workspace/Rocm_Project/pytorch_gfx803_build_v21_ARCHIVE/vision/torchvision/models/_meta.py
+/home/ai-conceptions/workspace/WOLFRAM_LLM_KIT/projects/quantum_mesh_poc/Pre-Planning_and_Staging_and_Document_Building/grok_master_testing.txt
+/home/ai-conceptions/workspace/brainflow_env/lib/python3.12/site-packages/torchvision/models/_meta.py
+/home/ai-conceptions/workspace/Rocm_Project/pytorch_gfx803_build/vision/torchvision/models/_meta.py
+/home/ai-conceptions/workspace/LABLAB/lablab-ai-web-data-unlocked-competition/5/vessel-production/Prologue/vliw_submission_1314/VLIW_OPTIMIZATION/docs/Pre-Planning_and_Staging_and_Document_Building/vessel_master_testing.txt
+/home/ai-conceptions/workspace/claude-desktop-custom/BrightData_Submission/lablab-ai-web-data-unlocked-competition/5/vessel-production/Prologue/vliw_submission_1314/VLIW_OPTIMIZATION/docs/Pre-Planning_and_Staging_and_Document_Building/vessel_master_testing.txt
+/home/ai-conceptions/workspace/MyCSharpApp/00_Quarantine/05_BLED112_Hub_System/local_libs/torchvision/models/_meta.py
+/home/ai-conceptions/workspace/MyCSharpApp/00_Quarantine/02_System_Libraries_A/usr/lib/python3/dist-packages/yt_dlp/extractor/generic.py
+/home/ai-conceptions/workspace/MyCSharpApp/00_Quarantine/02_System_Libraries_A/usr/lib/python3/dist-packages/yt_dlp/extractor/lazy_extractors.py
+/home/ai-conceptions/workspace/MyCSharpApp/00_Quarantine/02_System_Libraries_A/usr/lib/python3/dist-packages/yt_dlp/extractor/_extractors.py
+/home/ai-conceptions/workspace/MyCSharpApp/00_Quarantine/02_System_Libraries_A/usr/lib/python3/dist-packages/yt_dlp/extractor/springboardplatform.py

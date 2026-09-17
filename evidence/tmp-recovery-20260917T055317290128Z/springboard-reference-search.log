@@ -1,0 +1,25 @@
+/home/ai-conceptions/workspace/TempleOS/test_integration.py:25:        tree_path = Path(r"E:\home\ai-conceptions\workspace\TempleOS\challenge1_ALL_400_trees_for_grok.py")
+/home/ai-conceptions/workspace/TempleOS/capture_layer/holyc_shell.py:21:    import challenge1_ALL_400_trees_for_grok as trees
+/home/ai-conceptions/workspace/TempleOS/capture_layer/bridges/holyc_brain_ingest.py:29:        print("Loading 400 trees from challenge1_ALL_400_trees_for_grok.py...")
+/home/ai-conceptions/workspace/TempleOS/capture_layer/bridges/holyc_brain_ingest.py:33:            import challenge1_ALL_400_trees_for_grok as trees_module
+/home/ai-conceptions/workspace/TempleOS/inventory.json:1240:      "challenge1_ALL_400_trees_for_grok.py",
+/home/ai-conceptions/workspace/TempleOS/inventory.json:8111:    "challenge1_ALL_400_trees_for_grok.py": {
+/home/ai-conceptions/workspace/TempleOS/inventory.json:8112:      "name": "challenge1_ALL_400_trees_for_grok.py",
+/home/ai-conceptions/workspace/TempleOS/temple_keeper.py:460:            self.WORKSPACE / 'challenge1_ALL_400_trees_for_grok.py'
+/home/ai-conceptions/workspace/TempleOS/tph_binary_renderer.py:51:    import challenge1_ALL_400_trees_for_grok as trees
+/home/ai-conceptions/workspace/TempleOS/fake_tree_comparison.py:21:    import challenge1_ALL_400_trees_for_grok as trees
+/home/ai-conceptions/workspace/TempleOS/holyc_brain_ingest.py:29:        print("Loading 400 trees from challenge1_ALL_400_trees_for_grok.py...")
+/home/ai-conceptions/workspace/TempleOS/holyc_brain_ingest.py:33:            import challenge1_ALL_400_trees_for_grok as trees_module
+/home/ai-conceptions/workspace/TempleOS/twna_tph_bridge.py:31:    import challenge1_ALL_400_trees_for_grok as trees
+/home/ai-conceptions/workspace/TempleOS/stream_full_system.py:33:    import challenge1_ALL_400_trees_for_grok as trees
+/home/ai-conceptions/workspace/TempleOS/twna_vga_stream.py:36:    import challenge1_ALL_400_trees_for_grok as trees
+/home/ai-conceptions/workspace/TempleOS/test_tree_loader.py:25:    import challenge1_ALL_400_trees_for_grok as trees_module
+/home/ai-conceptions/workspace/TempleOS/holyc_shell.py:21:    import challenge1_ALL_400_trees_for_grok as trees
+/home/ai-conceptions/workspace/TempleOS/temple_runtime.py:400:        tree_path = Path(r"E:\home\ai-conceptions\workspace\TempleOS\challenge1_ALL_400_trees_for_grok.py")
+/home/ai-conceptions/workspace/TempleOS/templeos_runner.py:25:TREES_FILE = Path(r"E:\home\ai-conceptions\workspace\TempleOS\challenge1_ALL_400_trees_for_grok.py")
+/home/ai-conceptions/workspace/TempleOS/templeos_runner.py:174:        import challenge1_ALL_400_trees_for_grok as trees
+/home/ai-conceptions/workspace/TempleOS/glassdoor.py:545:                files=['challenge1_ALL_400_trees_for_grok.py']
+/home/ai-conceptions/workspace/TempleOS/tree_lattice.py:412:    tree_path = Path(r"E:\home\ai-conceptions\workspace\TempleOS\challenge1_ALL_400_trees_for_grok.py")
+/home/ai-conceptions/workspace/TempleOS/temple_inventory.py:86:        'challenge1_ALL_400_trees_for_grok.py'
+
+search_exit=124

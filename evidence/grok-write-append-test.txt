@@ -1,0 +1,1 @@
+grok write syntax test 2026-09-17: line oneappend line two: structured write confirmed
