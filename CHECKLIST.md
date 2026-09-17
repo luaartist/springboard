@@ -1,0 +1,106 @@
+# Springboard — Local Work Checklist
+
+Purpose: maintain progress through small reversible changes and durable check-ins.
+Unchecked items are planned work, not claims of completion.
+
+## Working rules
+
+- Continue agreed local work without requesting permission at every checkbox.
+- Check in at milestone/session boundaries; record blockers and continue independent work.
+- Pause for unexpected user changes, destructive actions, unclear scope, cloud spending or publication outside authorization.
+- No automatic GitHub pushes, Modal uploads/jobs, IBM jobs, or credential sharing.
+- Preserve the verified trees during array/coupling experiments.
+- Separate hypotheses, source observations, and measured results.
+- Retain promising unverified ideas on a back-burner list with a proposed test.
+
+## 1. Local recovery baseline
+
+- [ ] Establish local Git history and record its recovery point.
+- [ ] Review ignore rules for environments, credentials, caches, generated data and large artifacts.
+- [ ] Capture reviewed working code/configuration in a separate baseline commit.
+- [ ] Record model size/hash; decide artifact policy before committing the 97 MB model.
+- [ ] Create a local experiment branch and make small focused commits.
+- [ ] Arrange independent backup; same-disk Git cannot protect against disk failure.
+
+Git protects only captured content. A checklist-only commit does NOT back up the model,
+evidence, runs or other untracked files. Avoid broad staging and destructive cleanup.
+
+## 2. Bounded source trail
+
+- [x] Inspect canonical TPH swarm plan and 156-node rationale.
+- [x] Inspect Modal/Ray actor and Qiskit comparison source.
+- [x] Distinguish separate eight-qubit simulations from one coupled 156-site lattice.
+- [x] Read installed Grok CLI help before attempting file operations.
+- [ ] Locate documented Grok file-write functionality, if available; do not invent syntax.
+- [ ] Maintain an index of absolute source paths, roles, limitations and evidence links.
+- [ ] Keep speculative spiral/physics mappings deferred until a testable bridge exists.
+
+## 3. Tree-array mathematical contract
+
+- [ ] Define X[plane, site, step, feature] with 100 feature slots.
+- [ ] Define Y[plane, site, step, tree] with 400 individual responses.
+- [ ] Record numeric tree order and RF/ExtraTrees family membership.
+- [ ] Separate site-specific persistent state from shared immutable model code.
+- [ ] Specify trigger, silence, adjacency, response projection and next-state update.
+- [ ] Label synthetic experiments separately from original EEG feature semantics.
+- [ ] Preserve individual responses; treat mean reduction as experimental until verified.
+- [ ] Use Wolfram for dimension checks, invariants, toy cases and boundedness assumptions.
+- [ ] Account for threshold discontinuities; do not assume smooth tree dynamics.
+
+## 4. Small local validation first
+
+- [ ] Implement a tiny CPU baseline with fixed seeds and explicit configuration.
+- [ ] Test shapes, ordering, finite outputs and deterministic repetition.
+- [ ] Test zero coupling and no external trigger as separate controls.
+- [ ] Compare a localized intervention with coupling disabled and enabled.
+- [ ] Record propagation, not just identical-output agreement.
+- [ ] Control gate randomness independently of model differences.
+- [ ] Fail explicitly on missing dependencies; reject fabricated fidelity and silent fallbacks.
+- [ ] Record actual commands, outcomes, limitations and artifact paths.
+
+## 5. Quimb / Ray / Qiskit / Modal gates
+
+- [ ] Specify encoding and normalization before claiming quantum-state semantics.
+- [ ] Compare small quimb cases with dense references; measure truncation error.
+- [ ] Verify Qiskit bit ordering and probability conventions on matching circuits.
+- [ ] Add Ray after local correctness; bound resources and define state ownership.
+- [ ] Define one-volume namespaces for model identity, plane/site state, config and runs.
+- [ ] Specify persistence, writer ownership and synchronization; storage is not coupling.
+- [ ] Verify remote artifact identity before deployment; upload history is not a fresh checksum.
+- [ ] Record resource estimates and obtain agreement before paid compute/hardware jobs.
+
+## 6. Promotion to the delivery repository
+
+- [ ] Review experiment diff/tests; preserve losing experiments locally.
+- [ ] Identify delivery repository and branch explicitly.
+- [ ] Review dependencies, secrets, generated files and model storage policy.
+- [ ] Transfer selected files/commits, not the entire scratch history by default.
+- [ ] Validate in the delivery checkout; record source/destination commit IDs.
+- [ ] Push only when authorized; record the promoted artifact manifest.
+
+## End-of-session check-in template
+
+Append dated entries. Annotate corrections rather than erasing earlier results.
+
+- Date / milestone / branch:
+- Files changed (absolute paths):
+- Checks actually executed and outcomes:
+- Evidence / run records:
+- Commit / recovery point:
+- Not tested / unresolved assumptions:
+- Blockers and independent work that can continue:
+- Next concrete action:
+- Cloud jobs / uploads / pushes performed:
+
+## Check-in — 2026-09-17 — Local checklist
+
+- Scope: checklist creation only; no model changes or research expansion.
+- File: /home/ai-conceptions/workspace/springboard/CHECKLIST.md
+- Grok help: exit 0; exposes --config, --development and --help, not file-write syntax.
+- Help output: /tmp/springboard-grok-help-checklist.txt (temporary, not durable evidence).
+- Creation uses the local editor rather than an undocumented Grok command.
+- Local Git initialized at /home/ai-conceptions/workspace/springboard; repository root verified. No remote configured at inspection.
+- Checklist-only recovery commit will be identifiable by subject: docs: establish local experiment checklist.
+- Final commit ID and validation outcome are reported in the task handoff; working-code/model baseline remains pending.
+- Next action: review ignore rules and choose the working-code baseline.
+- Model/cloud execution, uploads and pushes: none for this task.
