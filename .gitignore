@@ -1,0 +1,21 @@
+# Python environment & cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large model binaries / oversized generated modules
+# (Kept locally; checksum & metadata recorded in models/MODEL_MANIFEST.md)
+models/*.py
+!models/MODEL_MANIFEST.md
+
+# Ephemeral experiment run outputs
+# (Preserve runs directory structure, avoid tracking hundreds of intermediate JSON outputs)
+runs/*.json
+!runs/.gitkeep
+
+# Operating system / IDE artifacts
+.DS_Store
+*.swp
+*~
