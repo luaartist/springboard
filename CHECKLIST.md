@@ -123,6 +123,16 @@ Append dated entries. Annotate corrections rather than erasing earlier results.
 - Structured writes: append concatenates without a newline; end each --content with \n for separated sections.
 - No model execution, cloud jobs, uploads or pushes in this check-in.
 
+## Check-in — 2026-09-17 — First live firing of local entry points
+
+- 400-tree harness fired: `python3 -B crossfire_harness.py`; exit 0; checks passed:
+  expected_tree_counts, all_outputs_finite, identical_aliases_match_exactly, deterministic_repeat.
+- New run record: /home/ai-conceptions/workspace/springboard/runs/run_20260917T104939Z_seed7_perturb_f4.json.
+- Epoch2/TPH coupling script fired and failed as predicted: exit 1, FileNotFoundError on
+  Model_5/safetensor_output/model.safetensors. Clean failure, no fabricated output.
+- Command logs (temporary): /tmp/harness_run_20260917.log, /tmp/coupling_run_20260917.log.
+- No GPU, no Modal/IBM jobs, no uploads or pushes.
+
 ## Check-in — 2026-09-17 — Tree-Array Contract & Verification
 
 - Date / milestone / branch: 2026-09-17 / tree-array contract & baseline / branch: experiment/vessel-alpha-tree-array

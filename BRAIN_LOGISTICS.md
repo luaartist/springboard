@@ -143,3 +143,9 @@ No inspected source connects the 400-tree ensemble to the Epoch2/TPH/speech stac
 them is a PROPOSED adapter task subject to the same controls as the two-site experiment.
 FALSIFICATION_DEFINITIVE.json (2026-06-08) already falsifies particle-physics claims for
 that speech model; it remains usable as a coupling component, not as physics evidence.
+
+### Live fire results — 2026-09-17
+
+- 400-tree harness: exit 0; all four checks true; run_20260917T104939Z_seed7_perturb_f4.json written.
+- Epoch2/TPH coupling: exit 1, FileNotFoundError on Model_5 safetensors — missing-artifact failure is clean and explicit.
+- Verdict: the tree ensemble fires today; full-brain fire awaits Epoch2/Model_5 + NPY artifact restoration.
