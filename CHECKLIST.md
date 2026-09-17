@@ -15,7 +15,7 @@ Unchecked items are planned work, not claims of completion.
 
 ## 1. Local recovery baseline
 
-- [ ] Establish local Git history and record its recovery point.
+- [x] Establish local Git history; checklist-only recovery point: ead4fab.
 - [ ] Review ignore rules for environments, credentials, caches, generated data and large artifacts.
 - [ ] Capture reviewed working code/configuration in a separate baseline commit.
 - [ ] Record model size/hash; decide artifact policy before committing the 97 MB model.
@@ -104,3 +104,11 @@ Append dated entries. Annotate corrections rather than erasing earlier results.
 - Final commit ID and validation outcome are reported in the task handoff; working-code/model baseline remains pending.
 - Next action: review ignore rules and choose the working-code baseline.
 - Model/cloud execution, uploads and pushes: none for this task.
+
+### Completion annotation — 2026-09-17
+
+- Baseline committed locally on main: ead4fab (docs: establish local experiment checklist).
+- Baseline validation: git diff --cached --check passed; commit contained only CHECKLIST.md (106 lines).
+- Saved checklist read back successfully after resumption; recovery checkbox updated above.
+- Remaining baseline work: ignore-rule review and explicit selection of code/model artifacts. Existing untracked files are not backed up by this commit.
+- This annotation is a follow-up documentation change, not a model or experiment execution result.
