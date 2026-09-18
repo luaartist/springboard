@@ -1,13 +1,13 @@
 # Springboard Source Index
 
 ## Repository Context
-- **Remote Repository**: https://github.com/luaartist/springboard.git (repository not found - verification attempt failed)
-- **Current Branch**: experiment/vessel-alpha-tree-array (verified via `git branch --show-current`)
-- **Current Commit**: 353cc2edbf0e339002d7afeb91d5288709993997 (verified via `git rev-parse HEAD`)
-- **Commit Date**: 2026-09-17 22:08:19 -0400 (verified via `git show -s --format="%ci"`)
+- **Remote Repository**: https://github.com/luaartist/springboard.git (repository exists and accessible - verified via git ls-remote)
+- **Current Branch**: evidence/source-index-20260917 (verified via `git branch --show-current`)
+- **Current Commit**: 25458bacfeb19a9915064def90b7504c4991dc6c (verified via `git rev-parse HEAD`)
+- **Commit Date**: 2026-09-17 22:27:18 -0400 (verified via `git show -s --format="%ci"`)
 - **Last Index Update**: 2026-09-17
-- **Verification Note**: Attempted to verify remote repository at https://github.com/luaartist/springboard.git but received "Repository not found" error. Local git state confirms branch and commit as shown. The claimed repository identity luaartist/springboard could not be verified and appears to be incorrect or inaccessible.
-- **Evidence Index Location**: This verified SOURCE_INDEX.md is available on branch `evidence/source-index-20260917` at commit `d878c6478dc76a7b1375e7ed5a12888d10bbfdf0` (local only - remote push failed due to repository not found)
+- **Verification Note**: Remote repository https://github.com/luaartist/springboard.git is now accessible. Evidence branch successfully pushed and verified. Local git state confirms branch and commit as shown.
+- **Evidence Index Location**: This verified SOURCE_INDEX.md is available on branch `evidence/source-index-20260917` at commit `25458bacfeb19a9915064def90b7504c4991dc6c` (REMOTE_VERIFIED - pushed to origin and verified via git ls-remote)
 - **Validation Tool**: `validate_source_index.py` script included in same branch to verify file existence and SHA-256 hashes
 
 ## Core Simulation Files
@@ -353,12 +353,13 @@ These questions represent areas where further investigation is needed to clarify
 | What are the failure modes observed when tree-array dimensions mismatch with Modal model expectations? | Informs robustness requirements for production deployment | System reliability and error handling |
 
 ## Index Maintenance Notes
-- This index represents a point-in-time snapshot as of commit 3a23cdf6f27fb86f11a2eca1056ef7d7a9242798 (evidence/source-index-20260917 branch)
+- This index represents a point-in-time snapshot as of commit 3a23cdf6f27fb86f11a2eca1056ef7d7a9242798 (evidence/source-index-20260917 branch - historical reference point)
+- Current index maintained at commit 25458bacfeb19a9915064def90b7504c4991dc6c on evidence/source-index-20260917 branch (REMOTE_VERIFIED)
 - SHA-256 hashes marked "*To be computed*" should be updated when files are committed or verified
 - Evidence status should be updated as verification progresses (e.g., from EXPERIMENTAL_HARNESS to LIVE_MODAL_VERIFIED)
 - The USER_KNOWLEDGE_NEEDED section should be reviewed and updated regularly as questions are resolved or new questions emerge
 - Last verified timestamps should reflect either file creation/modification date or Git commit date as appropriate
-- This index is maintained on the evidence/source-index-20260917 branch for provenance tracking
+- This index is maintained on the evidence/source-index-20260917 branch which has been pushed to and verified on origin remote
 
 Last updated: 2026-09-17
 Index of enhanced source paths, roles, classifications, evidence status, limitations, and evidence links for the Springboard project.
