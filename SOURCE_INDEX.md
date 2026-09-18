@@ -7,6 +7,7 @@
 - **Commit Date**: 2026-09-17 22:08:19 -0400 (verified via `git show -s --format="%ci"`)
 - **Last Index Update**: 2026-09-17
 - **Verification Note**: Attempted to verify remote repository at https://github.com/luaartist/springboard.git but received "Repository not found" error. Local git state confirms branch and commit as shown. The claimed repository identity luaartist/springboard could not be verified and appears to be incorrect or inaccessible.
+- **Evidence Index Location**: This verified SOURCE_INDEX.md is available on branch `evidence/source-index-20260917` at commit `10628370e4c868c6b9bb545d6f131d06da226b41` (local only - remote push failed due to repository not found)
 
 ## Core Simulation Files
 
