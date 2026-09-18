@@ -50,7 +50,7 @@ def parse_source_index(index_file: Path) -> Dict[str, Dict[str, Any]]:
         line = lines[i]
         # Look for Local Path line
         # Extract the local path
-        local_path_match = re.search(r"- \*\*Local Path\*\*: `(.*?)`", line)
+        local_path_match = re.search(r"- \*\*Local Path\*\*:\s*(.*)", line)
         if not local_path_match:
             i += 1
             continue
@@ -63,7 +63,7 @@ def parse_source_index(index_file: Path) -> Dict[str, Dict[str, Any]]:
         if j >= len(lines):
             i = j
             continue
-        repo_path_match = re.search(r"- \*\*Repository Path\*\*: `(.*?)`", lines[j])
+        repo_path_match = re.search(r"- \*\*Repository Path\*\*:\s*(.*)", lines[j])
         if not repo_path_match:
             i = j + 1
             continue
@@ -76,7 +76,7 @@ def parse_source_index(index_file: Path) -> Dict[str, Dict[str, Any]]:
         if k >= len(lines):
             i = k
             continue
-        sha256_match = re.search(r"- \*\*SHA-256\*\*: `(.*?)`", lines[k])
+        sha256_match = re.search(r"- \*\*SHA-256\*\*:\s*(.*)", lines[k])
         if not sha256_match:
             i = k + 1
             continue
