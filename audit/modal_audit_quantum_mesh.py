@@ -134,12 +134,22 @@ def check_safetensor(file_path: Path) -> Dict[str, Any]:
 def main():
     # Configuration via environment variables
     quantum_mesh_base = os.environ.get("QUANTUM_MESH_BASE", "/vol/quantum_mesh")
-    index_file = os.environ.get("INDEX_FILE", "./SOURCE_INDEX.md")
     output_dir = os.environ.get("OUTPUT_DIR", ".")
+
+    # Look for index file in the volume first
+    volume_path = Path(quantum_mesh_base)
+    index_candidates = list(volume_path.rglob("*.safetensors.index.json"))
+    index_candidates += list(volume_path.rglob("*model*.index.json"))
+    index_candidates += list(volume_path.rglob("*manifest*.json"))
+
+    if index_candidates:
+        index_file = index_candidates[0]
+    else:
+        # Fall back to the environment variable or default
+        index_file = Path(os.environ.get("INDEX_FILE", "./SOURCE_INDEX.md"))
 
     # Convert to Path objects
     quantum_mesh_base = Path(quantum_mesh_base)
-    index_file = Path(index_file)
     output_dir = Path(output_dir)
 
     # Ensure output directory exists

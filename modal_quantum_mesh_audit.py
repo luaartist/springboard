@@ -3,7 +3,7 @@ import subprocess
 
 app = modal.App("quantum-mesh-identity-audit")
 
-image = modal.Image.debian_slim().pip_install("safetensors").add_local_python_source('audit').add_local_file("SOURCE_INDEX.md", "/root/SOURCE_INDEX.md")
+image = modal.Image.debian_slim().pip_install("safetensors").add_local_python_source('audit')
 
 volume = modal.Volume.from_name("Quantum_Mesh", create_if_missing=False)
 
