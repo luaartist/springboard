@@ -8,7 +8,7 @@ image = modal.Image.debian_slim().pip_install("safetensors")
 
 # Assuming we have a Modal volume named 'quantum_mesh' that contains the Quantum_Mesh data
 # Replace 'quantum_mesh' with the actual volume name if different
-volume = modal.Volume.from_name("quantum_mesh", create_if_missing=False)
+volume = modal.Volume.from_name("Quantum_Mesh", create_if_missing=False)
 
 @app.function(
     image=image,
