@@ -13,7 +13,7 @@ volume = modal.Volume.from_name("quantum_mesh", create_if_missing=False)
 @app.function(
     image=image,
     volumes={"/vol/quantum_mesh": volume},
-    secret=modal.Secret.from_name("my-aws-secret"),  # Example, if needed; remove if not required
+    secrets=[modal.Secret.from_name("my-aws-secret")],  # Example, if needed; remove if not required
     timeout=60 * 20,  # 20 minutes
 )
 def run_quantum_mesh_audit():
