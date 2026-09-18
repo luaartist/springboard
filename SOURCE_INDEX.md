@@ -1,12 +1,12 @@
 # Springboard Source Index
 
 ## Repository Context
-- **Remote Repository**: Verification attempted but output not captured due to shell integration; remote URL unknown
+- **Remote Repository**: https://github.com/luaartist/springboard.git (repository not found - verification attempt failed)
 - **Current Branch**: experiment/vessel-alpha-tree-array (verified via `git branch --show-current`)
 - **Current Commit**: 353cc2edbf0e339002d7afeb91d5288709993997 (verified via `git rev-parse HEAD`)
 - **Commit Date**: 2026-09-17 22:08:19 -0400 (verified via `git show -s --format="%ci"`)
 - **Last Index Update**: 2026-09-17
-- **Verification Note**: Remote repository identity could not be verified in this session due to technical limitations in output capture. Local git state confirms branch and commit as shown.
+- **Verification Note**: Attempted to verify remote repository at https://github.com/luaartist/springboard.git but received "Repository not found" error. Local git state confirms branch and commit as shown. The claimed repository identity luaartist/springboard could not be verified and appears to be incorrect or inaccessible.
 
 ## Core Simulation Files
 
