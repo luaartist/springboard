@@ -353,11 +353,12 @@ These questions represent areas where further investigation is needed to clarify
 | What are the failure modes observed when tree-array dimensions mismatch with Modal model expectations? | Informs robustness requirements for production deployment | System reliability and error handling |
 
 ## Index Maintenance Notes
-- This index represents a point-in-time snapshot as of commit 78a421cccbcaba29fd688371626e64cadf1df872
+- This index represents a point-in-time snapshot as of commit 5be3d2be783c68b39d30891bd0a8d269090de295 (evidence/source-index-20260917 branch)
 - SHA-256 hashes marked "*To be computed*" should be updated when files are committed or verified
 - Evidence status should be updated as verification progresses (e.g., from EXPERIMENTAL_HARNESS to LIVE_MODAL_VERIFIED)
 - The USER_KNOWLEDGE_NEEDED section should be reviewed and updated regularly as questions are resolved or new questions emerge
 - Last verified timestamps should reflect either file creation/modification date or Git commit date as appropriate
+- This index is maintained on the evidence/source-index-20260917 branch for provenance tracking
 
 Last updated: 2026-09-17
 Index of enhanced source paths, roles, classifications, evidence status, limitations, and evidence links for the Springboard project.
