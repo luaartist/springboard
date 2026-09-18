@@ -4,7 +4,7 @@ import modal
 app = modal.App("quantum-mesh-identity-audit")
 
 # Define the image with necessary dependencies
-image = modal.Image.debian_slim().pip_install_from_file("requirements-modal.txt")
+image = modal.Image.debian_slim().pip_install("safetensors")
 
 # Assuming we have a Modal volume named 'quantum_mesh' that contains the Quantum_Mesh data
 # Replace 'quantum_mesh' with the actual volume name if different
