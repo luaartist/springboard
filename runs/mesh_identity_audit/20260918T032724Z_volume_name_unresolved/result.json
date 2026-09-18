@@ -1,0 +1,12 @@
+{
+  "status": "AUDIT_EXECUTION_FAILED",
+  "stage": "VOLUME_MOUNT",
+  "requested_volume_name": "quantum_mesh",
+  "mount_path": "/vol/quantum_mesh",
+  "modal_app_id": "ap-A8lyVp3b3t33yow4Imgv5K",
+  "source_branch": "recovery/quantum-mesh-identity-audit-20260918",
+  "source_commit": "6e88de3eeadeb719324e1510e25cb45fb1384885",
+  "audit_script_sha256": "33d340abd7fc5185eb3abf4958a0a0b1aff89ebf9fc601a80cd9eb99ae15dc4f",
+  "conclusion": "VOLUME_NAME_UNRESOLVED",
+  "interpretation_limit": "Does not establish that Quantum_Mesh artifacts are absent from Modal."
+}
