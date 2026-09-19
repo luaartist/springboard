@@ -1,0 +1,170 @@
+{
+  "errors": [],
+  "files": {
+    "index_candidates": [
+      {
+        "path": "model.safetensors.index.json",
+        "size": 4462502
+      }
+    ],
+    "json_files": [
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/trees/5ef4f150ca3c1291f9d7c8d0f0df01e788cb7f4e.json",
+        "size": 2448
+      }
+    ],
+    "other": [
+      {
+        "path": "model-00001-of-00004.safetensors",
+        "size": 12584894648
+      },
+      {
+        "path": "model-00002-of-00004.safetensors",
+        "size": 12584902096
+      },
+      {
+        "path": "model-00003-of-00004.safetensors",
+        "size": 12584902096
+      },
+      {
+        "path": "model-00004-of-00004.safetensors",
+        "size": 12106127752
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/.gitignore",
+        "size": 1
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/CACHEDIR.TAG",
+        "size": 191
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/.gitattributes.lock",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/LICENSE.lock",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/LICENSE.md.lock",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/README.md.lock",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/-dFtyT7kcgbTHt1cy9JKqruJCR4=.7e6511857db6e377cb277222fbbba78f1bd696942e4322ce1a0c5d5fd2d17bed.991995ce.incomplete",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/DaGOU-KRMVrY0aYktrsE34tL0Bs=.d1e77839d5582906a1aee8bc786972342818be1ed5851480e333d80a96838840.00854693.incomplete",
+        "size": 17128830
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/IO4xwqmZYzFmxznkwkiNSBwO1H0=.f8f5a8a0d7bff108a48abec55cba1edf3f7f44530b84fbaa072535a999efd883.8deb2d95.incomplete",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model-00001-of-00004.safetensors.lock",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model-00002-of-00004.safetensors.lock",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model-00003-of-00004.safetensors.lock",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model-00004-of-00004.safetensors.lock",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model.safetensors.index.json.lock",
+        "size": 0
+      },
+      {
+        "path": "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/t9msAuTjAZjuQnmzGOwTjiptvIU=.01f36c855cbc01678f75da60fd7885fd72d81b9a76efeaa1804e184f5d191398.68df0a01.incomplete",
+        "size": 0
+      }
+    ],
+    "safetensors": [
+      {
+        "path": "model-00001-of-00004.safetensors",
+        "size": 12584894648
+      },
+      {
+        "path": "model-00002-of-00004.safetensors",
+        "size": 12584902096
+      },
+      {
+        "path": "model-00003-of-00004.safetensors",
+        "size": 12584902096
+      },
+      {
+        "path": "model-00004-of-00004.safetensors",
+        "size": 12106127752
+      }
+    ]
+  },
+  "hashes": {
+    "Theomatica--Quantam-Mesh/.cache/huggingface/.gitignore": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/CACHEDIR.TAG": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/.gitattributes.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/LICENSE.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/LICENSE.md.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/README.md.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/-dFtyT7kcgbTHt1cy9JKqruJCR4=.7e6511857db6e377cb277222fbbba78f1bd696942e4322ce1a0c5d5fd2d17bed.991995ce.incomplete": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/DaGOU-KRMVrY0aYktrsE34tL0Bs=.d1e77839d5582906a1aee8bc786972342818be1ed5851480e333d80a96838840.00854693.incomplete": "c86f70679f55e9ffb4a9364d57348a24abf024d7f9aae1c0d7bd2fb235dd4623",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/IO4xwqmZYzFmxznkwkiNSBwO1H0=.f8f5a8a0d7bff108a48abec55cba1edf3f7f44530b84fbaa072535a999efd883.8deb2d95.incomplete": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model-00001-of-00004.safetensors.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model-00002-of-00004.safetensors.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model-00003-of-00004.safetensors.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model-00004-of-00004.safetensors.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/model.safetensors.index.json.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/download/model4_mesh/t9msAuTjAZjuQnmzGOwTjiptvIU=.01f36c855cbc01678f75da60fd7885fd72d81b9a76efeaa1804e184f5d191398.68df0a01.incomplete": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theomatica--Quantam-Mesh/.cache/huggingface/trees/5ef4f150ca3c1291f9d7c8d0f0df01e788cb7f4e.json": "c159881a4c4708242993817fb6eb188f9546dba9f0c923fbe0a45415f24754e5",
+    "model-00001-of-00004.safetensors": "f8f5a8a0d7bff108a48abec55cba1edf3f7f44530b84fbaa072535a999efd883",
+    "model-00002-of-00004.safetensors": "01f36c855cbc01678f75da60fd7885fd72d81b9a76efeaa1804e184f5d191398",
+    "model-00003-of-00004.safetensors": "d1e77839d5582906a1aee8bc786972342818be1ed5851480e333d80a96838840",
+    "model-00004-of-00004.safetensors": "7e6511857db6e377cb277222fbbba78f1bd696942e4322ce1a0c5d5fd2d17bed",
+    "model.safetensors.index.json": "089cffbe22cc88b5638fe1b0aad1dc30a8e7efd9098c0a9d90793d87cc23042b"
+  },
+  "index_candidates": [
+    {
+      "path": "model.safetensors.index.json",
+      "size": 4462502
+    }
+  ],
+  "modal_app_id": "ta-01M2VT1S4EBBR0KEEB68TXHFPR",
+  "mount_path": "/vol/quantum_mesh",
+  "result_type": "SAFETENSORS_WITH_INDEX",
+  "run_id": "20260919T030808Z",
+  "safetensors_metadata": {},
+  "scan_timestamp": "/root",
+  "schemas": {
+    "Theomatica--Quantam-Mesh/.cache/huggingface/trees/5ef4f150ca3c1291f9d7c8d0f0df01e788cb7f4e.json": {
+      "top_level_keys": [
+        "format_version",
+        "files"
+      ]
+    },
+    "model.safetensors.index.json": {
+      "top_level_keys": [
+        "metadata",
+        "weight_map"
+      ]
+    }
+  },
+  "status": "MESH_INDEX_SCHEMA_INSPECTED",
+  "summary": {
+    "index_candidates_count": 1,
+    "json_files_count": 1,
+    "safetensors_count": 4,
+    "total_files": 25
+  },
+  "volume_name": "Quantum_Mesh"
+}
