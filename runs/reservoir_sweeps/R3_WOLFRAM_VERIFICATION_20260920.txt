@@ -1,0 +1,27 @@
+=== Leaky Reservoir Symbolic Analysis ===
+Carry-only pole (mesh-independent part): 0.7725
+Jacobian spectral bound  ρ ≤ β(1-λ) + (1-β)*g*||W||_op  = 0.9824999999999999
+Stable (sufficient) when rhoBound < 1.
+IN CORRIDOR (sufficient condition).
+Transfer function H(z):
+TransferFunctionModel[{{{0.21}, {-0.7725 + z}}, {{1}, {z}}}, z, SamplingPeriod -> 1]
+
+For memory capacity: larger |pole| (closer to 1) gives longer fading memory.
+Trade-off: too close to 1 + large inputGain can violate Gate A.1 RMS/entropy bounds.
+Example pole magnitudes for (carry, leak) pairs:
+{{0.906, 0.671, 0.342}, {0.915, 0.7025, 0.405}, {0.935, 0.7725, 0.545}, {0.9650000000000001, 0.8775, 0.755}}
+
+Recommended: keep |pole| in ~0.75-0.92 range for this mesh + sharpen loop.
+=== End ===
+
+=== R.3 formal record: per-arm contraction verdicts (g = 0.6) ===
+arm | beta | lambda | w_op | rho<=bound | lambda_boundary | contractive? | note
+d3  |  0.75  |  0.65  |  1.3625  |  0.466875  |  0.7275  |  False  |  best-by-separation cell
+d3  |  0.5  |  0.35  |  1.3625  |  0.73375  |  0.1825  |  True  |  smoke verification point (best contractive mc_lag1)
+d3  |  0.35  |  0.35  |  1.3625  |  0.758875  |  -0.518214  |  True  |  baseline
+qstep  |  0.55  |  0.2  |  1.  |  0.71  |  0.509091  |  False  |  best-by-mc_lag1 (NON-contractive)
+qstep  |  0.25  |  0.2  |  1.  |  0.65  |  -0.8  |  True  |  best contractive
+epoch2_brain  |  0.2  |  0.1  |  1.  |  0.66  |  -1.4  |  True  |  best + contractive
+tph  |  0.2  |  0.1  |  1.  |  0.66  |  -1.4  |  True  |  best + contractive
+R.3 done. Verdicts above are the durable mathematical confirmation.
+=== End R.3 ===

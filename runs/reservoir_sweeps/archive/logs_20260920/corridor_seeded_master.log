@@ -1,2 +1,9 @@
 nohup: ignoring input
 === START epoch2_brain 10:19:53 ===
+=== END epoch2_brain rc=0 10:22:03 ===
+=== START tph 10:22:03 ===
+=== END tph rc=0 10:22:35 ===
+=== START qstep 10:22:35 ===
+=== END qstep rc=0 10:22:59 ===
+=== START d3 10:22:59 ===
+=== END d3 rc=0 10:23:38 ===
