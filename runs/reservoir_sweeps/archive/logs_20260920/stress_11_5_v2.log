@@ -1,0 +1,178 @@
+nohup: ignoring input
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-CdSM5Ka7ThoeVsOvilgoL5
+Building image im-AWUU02t6jXNUEcUEYxBSt8
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 567.36ms
+
+Built image im-AWUU02t6jXNUEcUEYxBSt8 in 1.44s
+
+
+Building image im-m1C6W1hQkEvPzFTPDT546g
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 543.41ms
+
+Built image im-m1C6W1hQkEvPzFTPDT546g in 1.36s
+
+
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/stress_long_ho
+│   rizon.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+├── 🔨 Created mount poc_tph_forward.py
+├── 🔨 Created function run_stress_epoch2.
+└── 🔨 Created function run_stress_tph.
+11.5 long-horizon stress: 16 runs (['epoch2_brain', 'tph'] x ['edge', 'baseline'] x [100, 1000] x [plain, perturbed])
+{
+  "run_id": "20260920T123009Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000431,
+  "lag1": 0.958235502243042,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 132.5674
+}
+{
+  "run_id": "20260920T123009Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00055,
+  "lag1": -0.14159265160560608,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 130.4569
+}
+{
+  "run_id": "20260920T123014Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00055,
+  "lag1": -0.14159265160560608,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 134.2532
+}
+{
+  "run_id": "20260920T123025Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000471,
+  "lag1": 0.958235502243042,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 149.0582
+}
+{
+  "run_id": "20260920T124628Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000441,
+  "lag1": 0.677814245223999,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 1112.5069
+}
+{
+  "run_id": "20260920T124643Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00055,
+  "lag1": -0.8559675216674805,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 1123.8754
+}
+{
+  "run_id": "20260920T124830Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000441,
+  "lag1": 0.677814245223999,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 1231.2996
+}
+{
+  "run_id": "20260920T124859Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00055,
+  "lag1": -0.8559678792953491,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 1259.0275
+}
+{
+  "run_id": "20260920T124912Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.262844,
+  "lag1": 0.9732705354690552
+}
+{
+  "run_id": "20260920T124914Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.361219,
+  "lag1": 0.05634995549917221
+}
+{
+  "run_id": "20260920T124914Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.262276,
+  "lag1": 0.9732705354690552
+}
+{
+  "run_id": "20260920T124918Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.310653,
+  "lag1": 0.7875288128852844
+}
+{
+  "run_id": "20260920T124919Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.310653,
+  "lag1": 0.7875288128852844
+}{
+  "run_id": "20260920T124919Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.361261,
+  "lag1": -0.7926396131515503
+}
+
+{
+  "run_id": "20260920T124921Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.361223,
+  "lag1": 0.056349977850914
+}
+{
+  "run_id": "20260920T124924Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.36126,
+  "lag1": -0.7926396131515503
+
+Results -> /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/stress_long_horizon_20260920T124926Z.csv
+
+target         cell        hor  pert | gate   breach  maxEntR  sep_final recSteps  elapsed
+------------------------------------------------------------------------------------------------
+epoch2_brain   baseline    100 False | PASS     none   0.7856    0.00055        -     130s
+epoch2_brain   baseline    100  True | PASS     none   0.7857    0.00055        6     134s
+epoch2_brain   baseline   1000 False | PASS     none   0.7856    0.00055        -    1259s
+epoch2_brain   baseline   1000  True | PASS     none   0.7857    0.00055        5    1124s
+epoch2_brain   edge        100 False | PASS     none   0.7856    0.00043        -     133s
+epoch2_brain   edge        100  True | PASS     none   0.7856    0.00047       17     149s
+epoch2_brain   edge       1000 False | PASS     none   0.7856    0.00044        -    1113s
+epoch2_brain   edge       1000  True | PASS     none   0.7856    0.00044       17    1231s
+tph            baseline    100 False | PASS     none   0.7550    0.36122        -       6s
+tph            baseline    100  True | PASS     none   0.7550    0.36122        8      10s
+tph            baseline   1000 False | PASS     none   0.7550    0.36126        -      10s
+tph            baseline   1000  True | PASS     none   0.7550    0.36126        9      14s
+tph            edge        100 False | PASS     none   0.7550    0.26228        -       6s
+tph            edge        100  True | PASS     none   0.7550    0.26284       31       5s
+tph            edge       1000 False | PASS     none   0.7550    0.31065        -      10s
+tph            edge       1000  True | PASS     none   0.7550    0.31065       30      11s
+Stopping app - local entrypoint completed.
+}
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-CdSM5Ka7ThoeVsOvilgoL5

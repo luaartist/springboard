@@ -1,0 +1,105 @@
+target,cell,horizon,perturbed,carry_beta,leak_lambda,input_gain,run_id,gate_a1,reservoir_num_steps,n_steps,first_breach_step,min_rms,max_rms,mean_rms,max_ent_ratio,final_separation,mean_separation,mc_lag1,perturb_at,initial_deviation,recovery_steps,separation_recovered,elapsed_s,error
+epoch2_brain,edge,100,False,0.2,0.1,0.6,20260920T115254Z_epoch2brain,GATE_A1_NUMERICAL_STABILITY_PASS,100,200,,2.3499984741210938,2.3500001430511475,2.3499999499320983,0.7855519291412303,0.000431,0.00027258,0.958235502243042,,,,,122.6153,
+epoch2_brain,edge,100,True,0.2,0.1,0.6,20260920T115306Z_epoch2brain,GATE_A1_NUMERICAL_STABILITY_PASS,100,200,,2.3499984741210938,2.3796839714050293,2.3501483583450318,0.7856328768339897,0.000431,0.00027258,0.958235502243042,50,0.0,,True,135.6261,
+epoch2_brain,edge,1000,False,0.2,0.1,0.6,20260920T121025Z_epoch2brain,GATE_A1_NUMERICAL_STABILITY_PASS,1000,2000,,2.3499984741210938,2.3500003814697266,2.3500000305175783,0.7855650948964423,0.000441,0.00039382000000000094,0.677814245223999,,,,,1172.1435,
+epoch2_brain,edge,1000,True,0.2,0.1,0.6,20260920T120946Z_epoch2brain,GATE_A1_NUMERICAL_STABILITY_PASS,1000,2000,,2.3499984741210938,2.3796863555908203,2.3500148339271547,0.7856470553396027,0.000441,0.00039382000000000094,0.677814245223999,500,0.0,,True,1132.9802,
+epoch2_brain,baseline,100,False,0.35,0.35,0.6,20260920T115305Z_epoch2brain,GATE_A1_NUMERICAL_STABILITY_PASS,100,200,,2.34999942779541,2.3500003814697266,2.3499999058246615,0.7856398937474819,0.00055,0.0003866699999999997,-0.14159265160560608,,,,,133.1467,
+epoch2_brain,baseline,100,True,0.35,0.35,0.6,20260920T115220Z_epoch2brain,GATE_A1_NUMERICAL_STABILITY_PASS,100,200,,2.34999942779541,2.3796849250793457,2.3501483464241026,0.7857196840112117,0.00055,0.0003866499999999997,-0.141591414809227,50,0.0,,True,88.4355,
+epoch2_brain,baseline,1000,False,0.35,0.35,0.6,20260920T121415Z_epoch2brain,GATE_A1_NUMERICAL_STABILITY_PASS,1000,2000,,2.34999942779541,2.3500003814697266,2.3499999315738678,0.7856398937474819,0.00055,0.00041846700000000174,-0.8559678792953491,,,,,1400.4153,
+epoch2_brain,baseline,1000,True,0.35,0.35,0.6,20260920T122119Z_epoch2brain,GATE_A1_NUMERICAL_STABILITY_PASS,1000,2000,,2.34999942779541,2.3796849250793457,2.3500147746801376,0.7857196840112117,0.00055,0.00041846700000000174,-0.8559678792953491,500,0.0,,True,1230.7774,
+tph,edge,100,False,0.2,0.1,0.6,,ERROR,,0,,,,,,,,,,,,,,"Traceback (most recent call last):
+  File ""/root/stress_long_horizon.py"", line 128, in run_stress_point
+    result = poc.run_probe_stress(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 300, in run_probe_stress
+    return _poc_tph_impl(carry_beta=carry_beta, leak_lambda=leak_lambda,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 98, in _poc_tph_impl
+    assert ckpt.exists(), f""Missing TPH checkpoint: {ckpt}""
+           ^^^^^^^^^^^^^
+AssertionError: Missing TPH checkpoint: /weights/model-001.safetensors
+"
+tph,edge,100,True,0.2,0.1,0.6,,ERROR,,0,,,,,,,,,,,,,,"Traceback (most recent call last):
+  File ""/root/stress_long_horizon.py"", line 128, in run_stress_point
+    result = poc.run_probe_stress(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 300, in run_probe_stress
+    return _poc_tph_impl(carry_beta=carry_beta, leak_lambda=leak_lambda,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 98, in _poc_tph_impl
+    assert ckpt.exists(), f""Missing TPH checkpoint: {ckpt}""
+           ^^^^^^^^^^^^^
+AssertionError: Missing TPH checkpoint: /weights/model-001.safetensors
+"
+tph,edge,1000,False,0.2,0.1,0.6,,ERROR,,0,,,,,,,,,,,,,,"Traceback (most recent call last):
+  File ""/root/stress_long_horizon.py"", line 128, in run_stress_point
+    result = poc.run_probe_stress(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 300, in run_probe_stress
+    return _poc_tph_impl(carry_beta=carry_beta, leak_lambda=leak_lambda,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 98, in _poc_tph_impl
+    assert ckpt.exists(), f""Missing TPH checkpoint: {ckpt}""
+           ^^^^^^^^^^^^^
+AssertionError: Missing TPH checkpoint: /weights/model-001.safetensors
+"
+tph,edge,1000,True,0.2,0.1,0.6,,ERROR,,0,,,,,,,,,,,,,,"Traceback (most recent call last):
+  File ""/root/stress_long_horizon.py"", line 128, in run_stress_point
+    result = poc.run_probe_stress(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 300, in run_probe_stress
+    return _poc_tph_impl(carry_beta=carry_beta, leak_lambda=leak_lambda,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 98, in _poc_tph_impl
+    assert ckpt.exists(), f""Missing TPH checkpoint: {ckpt}""
+           ^^^^^^^^^^^^^
+AssertionError: Missing TPH checkpoint: /weights/model-001.safetensors
+"
+tph,baseline,100,False,0.35,0.35,0.6,,ERROR,,0,,,,,,,,,,,,,,"Traceback (most recent call last):
+  File ""/root/stress_long_horizon.py"", line 128, in run_stress_point
+    result = poc.run_probe_stress(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 300, in run_probe_stress
+    return _poc_tph_impl(carry_beta=carry_beta, leak_lambda=leak_lambda,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 98, in _poc_tph_impl
+    assert ckpt.exists(), f""Missing TPH checkpoint: {ckpt}""
+           ^^^^^^^^^^^^^
+AssertionError: Missing TPH checkpoint: /weights/model-001.safetensors
+"
+tph,baseline,100,True,0.35,0.35,0.6,,ERROR,,0,,,,,,,,,,,,,,"Traceback (most recent call last):
+  File ""/root/stress_long_horizon.py"", line 128, in run_stress_point
+    result = poc.run_probe_stress(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 300, in run_probe_stress
+    return _poc_tph_impl(carry_beta=carry_beta, leak_lambda=leak_lambda,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 98, in _poc_tph_impl
+    assert ckpt.exists(), f""Missing TPH checkpoint: {ckpt}""
+           ^^^^^^^^^^^^^
+AssertionError: Missing TPH checkpoint: /weights/model-001.safetensors
+"
+tph,baseline,1000,False,0.35,0.35,0.6,,ERROR,,0,,,,,,,,,,,,,,"Traceback (most recent call last):
+  File ""/root/stress_long_horizon.py"", line 128, in run_stress_point
+    result = poc.run_probe_stress(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 300, in run_probe_stress
+    return _poc_tph_impl(carry_beta=carry_beta, leak_lambda=leak_lambda,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 98, in _poc_tph_impl
+    assert ckpt.exists(), f""Missing TPH checkpoint: {ckpt}""
+           ^^^^^^^^^^^^^
+AssertionError: Missing TPH checkpoint: /weights/model-001.safetensors
+"
+tph,baseline,1000,True,0.35,0.35,0.6,,ERROR,,0,,,,,,,,,,,,,,"Traceback (most recent call last):
+  File ""/root/stress_long_horizon.py"", line 128, in run_stress_point
+    result = poc.run_probe_stress(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 300, in run_probe_stress
+    return _poc_tph_impl(carry_beta=carry_beta, leak_lambda=leak_lambda,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/poc_tph_forward.py"", line 98, in _poc_tph_impl
+    assert ckpt.exists(), f""Missing TPH checkpoint: {ckpt}""
+           ^^^^^^^^^^^^^
+AssertionError: Missing TPH checkpoint: /weights/model-001.safetensors
+"

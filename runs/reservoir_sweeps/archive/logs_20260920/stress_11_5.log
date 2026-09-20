@@ -1,0 +1,130 @@
+nohup: ignoring input
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-opCffhu2ms7d0Cg4QZtL7n
+Building image im-gsb854O4r2X95aL3zs31Lz
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 1.48s
+
+Built image im-gsb854O4r2X95aL3zs31Lz in 2.11s
+
+
+Building image im-ScPTAsCIcSBp41Y301RdFr
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 796.46ms
+
+Built image im-ScPTAsCIcSBp41Y301RdFr in 1.79s
+
+
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/stress_long_ho
+│   rizon.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+├── 🔨 Created mount poc_tph_forward.py
+└── 🔨 Created function run_stress_point.
+11.5 long-horizon stress: 16 runs (['epoch2_brain', 'tph'] x ['edge', 'baseline'] x [100, 1000] x [plain, perturbed])
+{
+  "run_id": "20260920T115220Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00055,
+  "lag1": -0.141591414809227,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 88.4355
+}
+{
+  "run_id": "20260920T115254Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000431,
+  "lag1": 0.958235502243042,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 122.6153
+}
+{
+  "run_id": "20260920T115305Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00055,
+  "lag1": -0.14159265160560608,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 133.1467
+}
+{
+  "run_id": "20260920T115306Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000431,
+  "lag1": 0.958235502243042,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 135.6261
+}
+Container terminated due to preemption. Your Function will be restarted with the same input. For more details, see https://modal.com/docs/guide/preemption
+{
+  "run_id": "20260920T120946Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000441,
+  "lag1": 0.677814245223999,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 1132.9802
+}
+{
+  "run_id": "20260920T121025Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000441,
+  "lag1": 0.677814245223999,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 1172.1435
+}
+{
+  "run_id": "20260920T121415Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00055,
+  "lag1": -0.8559678792953491,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 1400.4153
+}
+{
+  "run_id": "20260920T122119Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00055,
+  "lag1": -0.8559678792953491,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 1230.7774
+}
+
+Results -> /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/stress_long_horizon_20260920T122121Z.csv
+
+target         cell        hor  pert | gate   breach  maxEntR  sep_final recSteps  elapsed
+------------------------------------------------------------------------------------------------
+epoch2_brain   baseline    100 False | PASS     none   0.7856    0.00055        -     133s
+epoch2_brain   baseline    100  True | PASS     none   0.7857    0.00055     None      88s
+epoch2_brain   baseline   1000 False | PASS     none   0.7856    0.00055        -    1400s
+epoch2_brain   baseline   1000  True | PASS     none   0.7857    0.00055     None    1231s
+epoch2_brain   edge        100 False | PASS     none   0.7856    0.00043        -     123s
+epoch2_brain   edge        100  True | PASS     none   0.7856    0.00043     None     136s
+epoch2_brain   edge       1000 False | PASS     none   0.7856    0.00044        -    1172s
+epoch2_brain   edge       1000  True | PASS     none   0.7856    0.00044     None    1133s
+tph            baseline    100 False | ERROR    none        ?       None        -        ?
+tph            baseline    100  True | ERROR    none        ?       None     None        ?
+tph            baseline   1000 False | ERROR    none        ?       None        -        ?
+tph            baseline   1000  True | ERROR    none        ?       None     None        ?
+tph            edge        100 False | ERROR    none        ?       None        -        ?
+tph            edge        100  True | ERROR    none        ?       None     None        ?
+tph            edge       1000 False | ERROR    none        ?       None        -        ?
+tph            edge       1000  True | ERROR    none        ?       None     None        ?
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-opCffhu2ms7d0Cg4QZtL7n
