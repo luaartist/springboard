@@ -1,0 +1,2 @@
+run_id,pole,carry_beta,leak_lambda,input_gain,norm_mode,target,gate_a1,final_separation,mean_separation,lag1_cosine_mean,mc_lag1,mc_lag4,last_rms,mesh_w_op_norm,elapsed_s,gpu,params_source,error
+20260920T101021Z_poc_tph,0.825,0.5,0.35,0.6,rms_only,tph,GATE_A1_NUMERICAL_STABILITY_PASS,0.114982,0.036931875,0.8019331693649292,0.8019331693649292,0.9778839349746704,2.3499999046325684,1.0,4.4832,cpu,,

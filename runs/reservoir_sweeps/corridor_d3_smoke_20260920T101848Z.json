@@ -1,0 +1,35 @@
+{
+  "sweep": "corridor_d3_smoke",
+  "generated_at": "2026-09-20T10:18:48.367383+00:00",
+  "target": "d3",
+  "grid": [
+    [
+      0.5,
+      0.35,
+      0.6
+    ]
+  ],
+  "results": [
+    {
+      "carry_beta": 0.5,
+      "leak_lambda": 0.35,
+      "input_gain": 0.6,
+      "pole": 0.825,
+      "target": "d3",
+      "run_id": "20260920T101833Z_4480c810",
+      "norm_mode": "rms_only",
+      "gate_a1": "GATE_A1_NUMERICAL_STABILITY_PASS",
+      "final_separation": 9.715557098388672e-06,
+      "mean_separation": 4.6771764755249026e-05,
+      "lag1_cosine_mean": 0.991515106276462,
+      "mc_lag1": 0.033850113420109997,
+      "mc_lag4": 0.03722476281109266,
+      "last_rms": 2.3499999046325684,
+      "elapsed_s": 15.164669431,
+      "gpu": "CPU",
+      "params_source": "function_args_v1",
+      "mesh_w_op_norm": 1.3624539375305176,
+      "error": ""
+    }
+  ]
+}

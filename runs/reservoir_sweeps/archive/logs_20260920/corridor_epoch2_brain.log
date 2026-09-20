@@ -1,0 +1,220 @@
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-ySVA2VbiYU3iSNR0uUUet1
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/sweep_reservoi
+│   r_corridor.py
+├── 🔨 Created mount modal_d3_recurrent_loop.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+├── 🔨 Created mount poc_tph_forward.py
+├── 🔨 Created mount poc_quantum_step_forward.py
+├── 🔨 Created mount stitched_native_head.py
+├── 🔨 Created mount active_reservoir_params.json
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/Grok_Research_
+│   Tool/typesafe_addons
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/models
+├── 🔨 Created function run_point_d3.
+├── 🔨 Created function run_point_epoch2_brain.
+├── 🔨 Created function run_point_tph.
+└── 🔨 Created function run_point_qstep.
+Launching 19 corridor point(s) on Modal CPU (target=epoch2_brain)...
+{
+  "run_id": "20260920T094802Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000676,
+  "lag1": 0.08670974522829056,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 25.1307
+}
+{
+  "run_id": "20260920T094811Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000666,
+  "lag1": -0.30968210101127625,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 32.7166
+}
+{
+  "run_id": "20260920T094812Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000644,
+  "lag1": 0.1893148124217987,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 33.4234
+}
+{
+  "run_id": "20260920T094813Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000479,
+  "lag1": 0.5147393941879272,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 35.3699
+}
+{
+  "run_id": "20260920T094813Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000371,
+  "lag1": 0.8903707265853882,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 33.9694
+}
+{
+  "run_id": "20260920T094814Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000547,
+  "lag1": 0.5897770524024963,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 35.0529
+}
+{
+  "run_id": "20260920T094816Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000553,
+  "lag1": -0.1708163470029831,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 37.0997
+}
+{
+  "run_id": "20260920T094817Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000455,
+  "lag1": 0.5911240577697754,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 33.2761
+}
+{
+  "run_id": "20260920T094820Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000352,
+  "lag1": 0.8939865231513977,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 40.7896
+}
+{
+  "run_id": "20260920T094825Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000362,
+  "lag1": 0.9077382683753967,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 19.9511
+}
+{
+  "run_id": "20260920T094840Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000518,
+  "lag1": 0.2074168473482132,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 27.4588
+}
+{
+  "run_id": "20260920T094839Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000345,
+  "lag1": 0.8950610160827637,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 51.5957
+}
+{
+  "run_id": "20260920T094842Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00049,
+  "lag1": 0.6363568305969238,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 28.4146
+}
+{
+  "run_id": "20260920T094843Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000287,
+  "lag1": 0.9097791910171509,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 27.1238
+}
+{
+  "run_id": "20260920T094844Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000325,
+  "lag1": 0.9047859907150269,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 29.1579
+}
+{
+  "run_id": "20260920T094845Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000144,
+  "lag1": 0.9823657870292664,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 26.4137
+}
+{
+  "run_id": "20260920T094846Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000161,
+  "lag1": 0.9825060963630676,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 30.324
+}
+{
+  "run_id": "20260920T094847Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000518,
+  "lag1": 0.6598553657531738,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 29.564
+}
+{
+  "run_id": "20260920T094900Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000165,
+  "lag1": 0.9839946031570435,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 34.3272
+}
+
+Results written to /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/corridor_epoch2_brain_19pt_20260920T094901Z.csv
+
+   |p| |  carry |  leak |   w_op |  sep_final |  mc_lag1 | gate_a1
+----------------------------------------------------------------------------------------
+0.7725 |   0.35 |  0.35 | 1.0000 |    0.00048 |   0.5147 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.7725 |   0.65 |  0.65 | 1.0000 |    0.00067 |  -0.3097 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.7750 |   0.55 |  0.50 | 1.0000 |    0.00068 |   0.0867 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8075 |   0.45 |  0.35 | 1.0000 |    0.00055 |   0.5898 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8120 |   0.06 |  0.20 | 1.0000 |    0.00037 |   0.8904 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8250 |   0.65 |  0.50 | 1.0000 |    0.00064 |   0.1893 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8300 |   0.15 |  0.20 | 1.0000 |    0.00035 |   0.8940 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8375 |   0.75 |  0.65 | 1.0000 |    0.00055 |  -0.1708 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8425 |   0.55 |  0.35 | 1.0000 |    0.00046 |   0.5911 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8500 |   0.25 |  0.20 | 1.0000 |    0.00034 |   0.8951 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8700 |   0.35 |  0.20 | 1.0000 |    0.00036 |   0.9077 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8750 |   0.75 |  0.50 | 1.0000 |    0.00052 |   0.2074 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8775 |   0.65 |  0.35 | 1.0000 |    0.00049 |   0.6364 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8900 |   0.45 |  0.20 | 1.0000 |    0.00032 |   0.9048 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9060 |   0.06 |  0.10 | 1.0000 |    0.00016 |   0.9825 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9100 |   0.55 |  0.20 | 1.0000 |    0.00029 |   0.9098 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9125 |   0.75 |  0.35 | 1.0000 |    0.00052 |   0.6599 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9150 |   0.15 |  0.10 | 1.0000 |    0.00014 |   0.9824 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9200 |   0.20 |  0.10 | 1.0000 |    0.00016 |   0.9840 | GATE_A1_NUMERICAL_STABILITY_PASS
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-ySVA2VbiYU3iSNR0uUUet1

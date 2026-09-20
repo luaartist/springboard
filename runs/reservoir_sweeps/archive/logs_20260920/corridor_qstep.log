@@ -1,0 +1,163 @@
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-wPTZnM6dksUnZXqQVFH0bQ
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/sweep_reservoi
+│   r_corridor.py
+├── 🔨 Created mount modal_d3_recurrent_loop.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+├── 🔨 Created mount poc_tph_forward.py
+├── 🔨 Created mount poc_quantum_step_forward.py
+├── 🔨 Created mount stitched_native_head.py
+├── 🔨 Created mount active_reservoir_params.json
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/Grok_Research_
+│   Tool/typesafe_addons
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/models
+├── 🔨 Created function run_point_d3.
+├── 🔨 Created function run_point_epoch2_brain.
+├── 🔨 Created function run_point_tph.
+└── 🔨 Created function run_point_qstep.
+Launching 19 corridor point(s) on Modal CPU (target=qstep)...
+{
+  "run_id": "20260920T094944Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 1.066794,
+  "lag1": 0.9227246642112732
+}
+{
+  "run_id": "20260920T094945Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 1.073272,
+  "lag1": 0.9223946332931519
+}
+{
+  "run_id": "20260920T094945Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.969318,
+  "lag1": 0.9167852401733398
+}
+{
+  "run_id": "20260920T094946Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.955461,
+  "lag1": 0.9205209016799927
+}
+{
+  "run_id": "20260920T094947Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 1.091953,
+  "lag1": 0.9264975190162659
+}
+{
+  "run_id": "20260920T094948Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 1.017291,
+  "lag1": 0.9280612468719482
+}
+{
+  "run_id": "20260920T094948Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.959573,
+  "lag1": 0.9255490303039551
+}{
+  "run_id": "20260920T094948Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.938556,
+  "lag1": 0.9193247556686401
+}
+
+{
+  "run_id": "20260920T094948Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.960956,
+  "lag1": 0.9282463192939758
+}
+{
+  "run_id": "20260920T094948Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.998932,
+  "lag1": 0.9300791621208191
+}
+{
+  "run_id": "20260920T094949Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 1.000049,
+  "lag1": 0.9277523159980774
+}
+{
+  "run_id": "20260920T094949Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 1.002497,
+  "lag1": 0.915949285030365
+}
+{
+  "run_id": "20260920T094948Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.960565,
+  "lag1": 0.9240919947624207
+}
+{
+  "run_id": "20260920T094949Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 1.0712,
+  "lag1": 0.9240389466285706
+}
+{
+  "run_id": "20260920T094951Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.952476,
+  "lag1": 0.92722088098526
+}
+{
+  "run_id": "20260920T094951Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 1.042017,
+  "lag1": 0.9352363348007202
+}
+{
+  "run_id": "20260920T094951Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.952699,
+  "lag1": 0.9192845821380615
+}
+{
+  "run_id": "20260920T094951Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.878303,
+  "lag1": 0.9146776795387268
+}
+{
+  "run_id": "20260920T094952Z_poc_qstep",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.987314,
+  "lag1": 0.9243360161781311
+}
+
+Results written to /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/corridor_qstep_19pt_20260920T094954Z.csv
+
+   |p| |  carry |  leak |   w_op |  sep_final |  mc_lag1 | gate_a1
+----------------------------------------------------------------------------------------
+0.7725 |   0.35 |  0.35 | 1.0000 |    1.06679 |   0.9227 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.7725 |   0.65 |  0.65 | 1.0000 |    0.96932 |   0.9168 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.7750 |   0.55 |  0.50 | 1.0000 |    0.95546 |   0.9205 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8075 |   0.45 |  0.35 | 1.0000 |    1.00005 |   0.9278 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8120 |   0.06 |  0.20 | 1.0000 |    1.07327 |   0.9224 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8250 |   0.65 |  0.50 | 1.0000 |    1.01729 |   0.9281 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8300 |   0.15 |  0.20 | 1.0000 |    1.00250 |   0.9159 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8375 |   0.75 |  0.65 | 1.0000 |    0.93856 |   0.9193 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8425 |   0.55 |  0.35 | 1.0000 |    0.95957 |   0.9255 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8500 |   0.25 |  0.20 | 1.0000 |    0.96096 |   0.9282 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8700 |   0.35 |  0.20 | 1.0000 |    1.09195 |   0.9265 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8750 |   0.75 |  0.50 | 1.0000 |    0.99893 |   0.9301 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8775 |   0.65 |  0.35 | 1.0000 |    0.96057 |   0.9241 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8900 |   0.45 |  0.20 | 1.0000 |    1.07120 |   0.9240 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9060 |   0.06 |  0.10 | 1.0000 |    0.95248 |   0.9272 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9100 |   0.55 |  0.20 | 1.0000 |    1.04202 |   0.9352 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9125 |   0.75 |  0.35 | 1.0000 |    0.95270 |   0.9193 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9150 |   0.15 |  0.10 | 1.0000 |    0.87830 |   0.9147 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9200 |   0.20 |  0.10 | 1.0000 |    0.98731 |   0.9243 | GATE_A1_NUMERICAL_STABILITY_PASS
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-wPTZnM6dksUnZXqQVFH0bQ

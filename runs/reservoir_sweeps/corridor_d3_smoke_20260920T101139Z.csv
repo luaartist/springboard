@@ -1,0 +1,15 @@
+run_id,pole,carry_beta,leak_lambda,input_gain,norm_mode,target,gate_a1,final_separation,mean_separation,lag1_cosine_mean,mc_lag1,mc_lag4,last_rms,mesh_w_op_norm,elapsed_s,gpu,params_source,error
+,0.825,0.5,0.35,0.6,rms_only,d3,ERROR,,,,,,,,,,,"^^^^^^^^^^^^^^^^^^
+  File ""/root/modal_d3_recurrent_loop.py"", line 682, in run_b1_probe_with_explicit_params
+    report = experiment(run_id)
+             ^^^^^^^^^^^^^^^^^^
+  File ""/root/modal_d3_recurrent_loop.py"", line 739, in experiment
+    tree_funcs, epoch2_arm, mesh_weights = _load_components_cached()
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/modal_d3_recurrent_loop.py"", line 644, in _load_components_cached
+    load_epoch2_wide_arm(),
+    ^^^^^^^^^^^^^^^^^^^^^^
+  File ""/root/modal_d3_recurrent_loop.py"", line 295, in load_epoch2_wide_arm
+    raise FileNotFoundError(f'Epoch 2 master checkpoint not found. Tried: {ckpt_candidates}')
+FileNotFoundError: Epoch 2 master checkpoint not found. Tried: [PosixPath('/epoch2/quantum_epoch2_master.pt'), PosixPath('/weights/quantum_epoch2_master.pt'), PosixPath('/weights/epoch2/quantum_epoch_2.pt'), PosixPath('/weights/epoch2/quantum_epoch2_master.pt'), PosixPath('/home/ai-conceptions/workspace/quantum_epoch2_master.pt'), PosixPath('/home/ai-conceptions/workspace/01_Weights/quantum_epoch_2.pt'), PosixPath('/home/ai-conceptions/workspace/quantum-mesh/ai-model-testing/Model_5/quantum_epoch2_master.pt')]
+"

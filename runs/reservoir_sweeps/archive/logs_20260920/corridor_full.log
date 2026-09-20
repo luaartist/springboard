@@ -1,0 +1,2068 @@
+nohup: ignoring input
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-saEXGQ73drI26joiUJCnMA
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/sweep_reservoi
+│   r_corridor.py
+├── 🔨 Created mount modal_d3_recurrent_loop.py
+├── 🔨 Created mount stitched_native_head.py
+├── 🔨 Created mount active_reservoir_params.json
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/Grok_Research_
+│   Tool/typesafe_addons
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/models
+└── 🔨 Created function run_point.
+Launching 19 corridor point(s) on Modal CPU containers...
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063842Z_5197fa4e carry=0.45 gain=0.6 leak=0.35 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+Found 400 tree functions[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063842Z_91d15055 carry=0.65 gain=0.6 leak=0.5 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063842Z_0850d2c1 carry=0.75 gain=0.6 leak=0.65 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063840Z_9d58854a carry=0.35 gain=0.6 leak=0.35 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063843Z_31949fbc carry=0.55 gain=0.6 leak=0.35 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']
+
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063843Z_be4fc825 carry=0.65 gain=0.6 leak=0.65 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight'][SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063844Z_331a720f carry=0.25 gain=0.6 leak=0.2 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063844Z_3e3ae2d3 carry=0.15 gain=0.6 leak=0.2 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063841Z_d7737cc7 carry=0.55 gain=0.6 leak=0.5 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']
+Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+[COMPONENTS] cached for this container.
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.35, gain=0.6, leak=0.35, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']
+mesh_out: mean=-0.025140 std=1.246878[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T06:34:40",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T06:34:40 sha=9dd08cd6e6fd
+[SWEEP_POINT] run_id=20260920T063844Z_e0928f9d carry=0.06 gain=0.6 leak=0.2 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']
+Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']
+Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+[COMPONENTS] cached for this container.
+Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.75, gain=0.6, leak=0.65, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+[COMPONENTS] cached for this container.
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.65, gain=0.6, leak=0.5, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+[COMPONENTS] cached for this container.
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.65, gain=0.6, leak=0.65, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+[COMPONENTS] cached for this container.
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.55, gain=0.6, leak=0.35, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight'][COMPONENTS] cached for this container.
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+mesh_out: mean=-0.025140 std=1.246878x_next (post-reservoir): mean=-0.058709 std=2.349669
+END A step 0
+START A step 1 byte=0xaa
+
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.45, gain=0.6, leak=0.35, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+
+x_next (post-reservoir): mean=-0.086406 std=2.348814
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']
+x_next (post-reservoir): mean=-0.060534 std=2.349623
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.061073 std=2.349609
+END A step 2
+START A step 3 byte=0xaa
+x_next (post-reservoir): mean=-0.087045 std=2.348790
+END A step 1
+START A step 2 byte=0x55
+
+x_next (post-reservoir): mean=-0.044126 std=2.349988
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.045973 std=2.349953
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.051193 std=2.349845
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.050717 std=2.349855
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.054020 std=2.349782
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.051815 std=2.349831
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.054221 std=2.349777
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.050999 std=2.349849
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.053171 std=2.349801
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.049449 std=2.349883
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.084036 std=2.348900
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.044126 std=2.349988
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.056952 std=2.349713
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.045973 std=2.349953
+END B step 1
+START B step 2 byte=0xff
+
+x_next (post-reservoir): mean=-0.034243 std=2.350153
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.043312 std=2.350004
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.037331 std=2.350106
+mesh_out: mean=-0.025140 std=1.246878
+
+x_next (post-reservoir): mean=-0.057865 std=2.349690
+END A step 4
+START A step 5 byte=0xaa
+x_next (post-reservoir): mean=-0.027666 std=2.350240
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+
+x_next (post-reservoir): mean=-0.079294 std=2.349065
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.076410 std=2.349160
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.058903 std=1.256924
+END A step 1
+START A step 2 byte=0x55
+x_next (post-reservoir): mean=-0.051640 std=2.349835
+END A step 5
+START A step 6 byte=0x55
+[COMPONENTS] cached for this container.
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.25, gain=0.6, leak=0.2, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.043598 std=2.349998
+x_next (post-reservoir): mean=-0.068825 std=2.349395
+END B step 3
+START B step 4 byte=0x55
+
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+[COMPONENTS] cached for this container.
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.55, gain=0.6, leak=0.5, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.025140 std=1.246878END A step 2
+START A step 3 byte=0xaa
+x_next (post-reservoir): mean=-0.069617 std=2.349371
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.030031 std=2.350211
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+
+x_next (post-reservoir): mean=-0.054018 std=2.349782
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.071714 std=2.349308
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.041341 std=2.350039
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.035965 std=2.350128
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.068300 std=2.349410
+END A step 6
+START A step 7 byte=0xaa
+x_next (post-reservoir): mean=0.006451 std=2.350394
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.047369 std=2.349925
+END A step 7
+START A step 8 byte=0x55
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.070256 std=2.349352
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.003473 std=2.350400
+END A step 1
+mesh_out: mean=-0.007684 std=1.229565START A step 2 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.046298 std=2.349947
+
+x_next (post-reservoir): mean=-0.036798 std=2.350115
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=0.007426 std=1.145877
+mesh_out: mean=-0.007684 std=1.229565
+
+x_next (post-reservoir): mean=-0.051020 std=2.349849
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.043507 std=2.350000END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878x_next (post-reservoir): mean=-0.064447 std=2.349519
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.006305 std=2.350395
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.044451 std=2.349983
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.041524 std=2.350036
+x_next (post-reservoir): mean=-0.061216 std=2.349605
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.061568 std=2.349596
+END A step 8
+START A step 9 byte=0xaa
+
+END A step 0
+START A step 1 byte=0xaa
+
+x_next (post-reservoir): mean=-0.041271 std=2.350040
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.085362 std=2.348852
+END A step 5
+START A step 6 byte=0x55
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.045475 std=2.349963
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.054827 std=2.349763
+END A step 9
+START B step 0 byte=0x55
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.046663 std=2.349939
+END A step 6
+START A step 7 byte=0xaa
+x_next (post-reservoir): mean=-0.058709 std=2.349669
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.008714 std=2.350387
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.085354 std=2.348852
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.049786 std=2.349875mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.025140 std=1.246878x_next (post-reservoir): mean=-0.023328 std=2.350287
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.081299 std=2.348996
+
+END A step 2
+START A step 3 byte=0xaa
+
+x_next (post-reservoir): mean=-0.060534 std=2.349623
+END B step 1
+START B step 2 byte=0xff
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.016838 std=2.350343mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.040904 std=2.350047
+END A step 7
+START A step 8 byte=0x55
+
+x_next (post-reservoir): mean=-0.086406 std=2.348814
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.052616 std=2.349814
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.007684 std=1.229565
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.087045 std=2.348790
+END B step 1
+START B step 2 byte=0xff
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.040677 std=2.350051
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.044226 std=2.349987
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.046456 std=2.349944
+END A step 8
+START A step 9 byte=0xaa
+
+x_next (post-reservoir): mean=-0.047976 std=2.349913
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.091115 std=2.348636
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.018119 std=2.350333
+END A step 5
+START A step 6 byte=0x55
+
+x_next (post-reservoir): mean=-0.024398 std=2.350276
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.028755 std=2.350227
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.042565 std=2.350017
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.007684 std=1.229565END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.081024 std=2.349006
+END B step 2
+START B step 3 byte=0x0
+
+x_next (post-reservoir): mean=-0.040325 std=2.350057
+END A step 9
+START B step 0 byte=0x55
+x_next (post-reservoir): mean=-0.051042 std=2.349849
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.086719 std=2.348802
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.034243 std=2.350153
+mesh_out: mean=-0.058903 std=1.256924mesh_out: mean=-0.025140 std=1.246878
+
+x_next (post-reservoir): mean=-0.024800 std=2.350272
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.029444 std=2.350219
+END A step 3
+START A step 4 byte=0x55
+END B step 0
+START B step 1 byte=0xaa
+
+x_next (post-reservoir): mean=-0.111131 std=2.347773
+END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.033282 std=2.350167
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.047174 std=2.349929
+END A step 5
+START A step 6 byte=0x55
+x_next (post-reservoir): mean=-0.045641 std=2.349960
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.037331 std=2.350106mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.050277 std=2.349865
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.043273 std=2.350004
+END A step 9
+START B step 0 byte=0x55
+
+x_next (post-reservoir): mean=-0.080137 std=2.349036
+END B step 5
+START B step 6 byte=0xff
+
+END B step 1
+START B step 2 byte=0xff
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.105262 std=2.348044
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.027666 std=2.350240
+END B step 0
+START B step 1 byte=0xaa
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.029695 std=2.350215
+x_next (post-reservoir): mean=-0.033542 std=2.350163
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.099208 std=2.348308
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.066142 std=2.349472
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.024916 std=2.350271
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.030533 std=2.350204
+END A step 8
+START A step 9 byte=0xaa
+END B step 9
+
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.045524 std=2.349962
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=0.007426 std=1.145877
+Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.095790 std=2.348450
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.072145 std=2.349295
+END B step 3
+START B step 4 byte=0x55
+
+x_next (post-reservoir): mean=-0.030031 std=2.350211
+END B step 1
+START B step 2 byte=0xff
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9590877200427809, 'memory_capacity_lag_1': 0.0533209496030682, 'memory_capacity_lag_2': 0.051806713790736265, 'memory_capacity_lag_3': 0.050556394531775045, 'memory_capacity_lag_4': 0.053745835641166195}
+[SWEEP_POINT] run_id=20260920T063853Z_d10fbf6a carry=0.35 gain=0.6 leak=0.2 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] warm reuse (cache hit).
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.35, gain=0.6, leak=0.2, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+x_next (post-reservoir): mean=-0.036892 std=2.350113
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.049049 std=2.349891
+END A step 8
+START A step 9 byte=0xaa
+x_next (post-reservoir): mean=-0.087775 std=2.348763
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.029676 std=2.350215
+END A step 9
+START B step 0 byte=0x55
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.092301 std=2.348589
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.026550 std=2.350253x_next (post-reservoir): mean=-0.071885 std=2.349303
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.036724 std=2.350116
+END A step 7
+START A step 8 byte=0x55
+x_next (post-reservoir): mean=0.054600 std=2.349768
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.082748 std=2.348945
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.924314420474203, 'memory_capacity_lag_1': 0.06683269579355654, 'memory_capacity_lag_2': 0.0677605750453141, 'memory_capacity_lag_3': 0.060613855144337696, 'memory_capacity_lag_4': 0.06978001084644347}
+
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.066224 std=2.349470
+x_next (post-reservoir): mean=-0.043977 std=2.349992
+END A step 9
+START B step 0 byte=0x55
+[SWEEP_POINT] run_id=20260920T063853Z_a52b4aab carry=0.75 gain=0.6 leak=0.5 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] warm reuse (cache hit).
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.75, gain=0.6, leak=0.5, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+
+x_next (post-reservoir): mean=0.006451 std=2.350394
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.052833 std=2.349809
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.050178 std=2.349867
+END B step 5
+START B step 6 byte=0xff
+[COMPONENTS] cached for this container.
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.06, gain=0.6, leak=0.2, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.110482 std=2.347804
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.105202 std=2.348047
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.043507 std=2.350000
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.030217 std=2.350209
+END B step 3
+START B step 4 byte=0x55
+
+x_next (post-reservoir): mean=-0.039651 std=2.350068
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.003473 std=2.350400
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.052723 std=2.349811
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+END A step 0
+START A step 1 byte=0xaa
+
+x_next (post-reservoir): mean=0.045496 std=2.349962
+END A step 2
+START A step 3 byte=0xaa
+END B step 6
+START B step 7 byte=0x0
+x_next (post-reservoir): mean=-0.054319 std=2.349775
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.025664 std=2.350263
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.039091 std=2.350078
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.096651 std=2.348414
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9439396544506675, 'memory_capacity_lag_1': 0.0634965478981796, 'memory_capacity_lag_2': 0.06364229487048255, 'memory_capacity_lag_3': 0.05887085341793649, 'memory_capacity_lag_4': 0.06540228216908872}
+[SWEEP_POINT] run_id=20260920T063853Z_2a30917a carry=0.65 gain=0.6 leak=0.35 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] warm reuse (cache hit).
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.65, gain=0.6, leak=0.35, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.045475 std=2.349963
+END B step 1
+START B step 2 byte=0xff
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.043223 std=2.350005
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.085899 std=2.348832
+mesh_out: mean=-0.025140 std=1.246878
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.009844 std=2.350382
+END A step 2
+START A step 3 byte=0xaa
+x_next (post-reservoir): mean=-0.054435 std=2.349772
+END B step 5
+START B step 6 byte=0xff
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.023328 std=2.350287
+END B step 0
+START B step 1 byte=0xaa
+END B step 1
+START B step 2 byte=0xff
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.006438 std=2.350394
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.019151 std=2.350325
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.005573 std=2.350396
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.084544 std=2.348881
+END B step 8
+x_next (post-reservoir): mean=-0.039582 std=2.350070
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.049157 std=2.349889
+END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.042149 std=2.350025
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.038950 std=2.350080
+END A step 1
+START A step 2 byte=0x55
+START B step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.025140 std=1.246878END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.026606 std=2.350252
+mesh_out: mean=-0.007684 std=1.229565
+
+x_next (post-reservoir): mean=-0.024398 std=2.350276
+END B step 1
+START B step 2 byte=0xff
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.074498 std=2.349222
+END B step 3
+START B step 4 byte=0x55
+
+x_next (post-reservoir): mean=-0.006904 std=2.350393
+END A step 4
+START A step 5 byte=0xaa
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.026438 std=2.350254
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.069565 std=2.349373x_next (post-reservoir): mean=-0.075183 std=2.349200
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9175011139166983, 'memory_capacity_lag_1': 0.07522102293411367, 'memory_capacity_lag_2': 0.07767669132186307, 'memory_capacity_lag_3': 0.06817620833787848, 'memory_capacity_lag_4': 0.08027624315582216}
+mesh_out: mean=0.007426 std=1.145877
+mesh_out: mean=-0.025140 std=1.246878[SWEEP_POINT] run_id=20260920T063854Z_9fa0768b carry=0.45 gain=0.6 leak=0.2 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] warm reuse (cache hit).
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.45, gain=0.6, leak=0.2, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.009324 std=2.350384
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565x_next (post-reservoir): mean=-0.022798 std=2.350292
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.022681 std=2.350293
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.035860 std=2.350129
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.033375 std=2.350166
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.026242 std=2.350256
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.023798 std=2.350282
+END A step 7
+START A step 8 byte=0x55
+
+x_next (post-reservoir): mean=-0.028039 std=2.350235
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.074415 std=2.349224
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.071144 std=2.349326
+
+x_next (post-reservoir): mean=0.029423 std=2.350219
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=0.007426 std=1.145877
+
+x_next (post-reservoir): mean=-0.036720 std=2.350116
+END B step 3
+START B step 4 byte=0x55
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.070540 std=2.349344
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.027591 std=2.350241
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878x_next (post-reservoir): mean=-0.023757 std=2.350283
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.011499 std=2.350375
+END A step 4
+START A step 5 byte=0xaa
+x_next (post-reservoir): mean=-0.019080 std=2.350326
+END A step 6
+START A step 7 byte=0xaa
+
+x_next (post-reservoir): mean=0.054977 std=2.349760
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.060249 std=2.349630
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.053254 std=2.349799
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.019564 std=2.350322
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.008249 std=2.350389
+END A step 5
+START A step 6 byte=0x55
+
+x_next (post-reservoir): mean=-0.040627 std=2.350052
+END B step 4
+START B step 5 byte=0xaa
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.027466 std=2.350242
+END A step 8
+START A step 9 byte=0xaa
+
+x_next (post-reservoir): mean=-0.046571 std=2.349941
+END B step 7
+START B step 8 byte=0x55
+
+x_next (post-reservoir): mean=0.020745 std=2.350312
+END A step 2
+START A step 3 byte=0xaa
+
+x_next (post-reservoir): mean=0.017073 std=2.350341
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.014856 std=2.350356
+END A step 9
+START B step 0 byte=0x55
+x_next (post-reservoir): mean=-0.068947 std=2.349391
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.962940441934686, 'memory_capacity_lag_1': 0.05380455671662563, 'memory_capacity_lag_2': 0.05415251193982032, 'memory_capacity_lag_3': 0.05169409565518007, 'memory_capacity_lag_4': 0.05541680904570967}
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.041141 std=2.350043
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.046095 std=2.349951
+mesh_out: mean=-0.058903 std=1.256924mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.001304 std=2.350403mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.018703 std=2.350328
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=0.007426 std=1.145877
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.054600 std=2.349768
+END B step 0
+START B step 1 byte=0xaa
+
+END A step 6
+START A step 7 byte=0xaa
+
+x_next (post-reservoir): mean=-0.087569 std=2.348771
+END B step 7
+START B step 8 byte=0x55
+x_next (post-reservoir): mean=-0.050722 std=2.349855
+END B step 8
+START B step 9 byte=0xaa
+x_next (post-reservoir): mean=-0.039018 std=2.350079
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.043878 std=2.349993
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565[SWEEP_POINT] run_id=20260920T063855Z_ddaf3658 carry=0.06 gain=0.6 leak=0.1 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] warm reuse (cache hit).
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.06, gain=0.6, leak=0.1, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.063044 std=2.349557
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.052833 std=2.349809
+END B step 1
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.012085 std=2.350372
+END B step 6
+START B step 7 byte=0x0
+
+x_next (post-reservoir): mean=-0.003558 std=2.350400
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.085863 std=2.348834
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+START B step 2 byte=0xff
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.036675 std=2.350117mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.062250 std=2.349578
+END A step 1
+START A step 2 byte=0x55
+x_next (post-reservoir): mean=-0.049788 std=2.349875
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9608511736518458, 'memory_capacity_lag_1': 0.04670195491053164, 'memory_capacity_lag_2': 0.043927084175973304, 'memory_capacity_lag_3': 0.045534228481461894, 'memory_capacity_lag_4': 0.045884533028583974}
+[SWEEP_POINT] run_id=20260920T063855Z_4f47bf4a carry=0.55 gain=0.6 leak=0.2 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] warm reuse (cache hit).
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.55, gain=0.6, leak=0.2, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.078872 std=2.349079
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.940054178237915, 'memory_capacity_lag_1': 0.0656109994375392, 'memory_capacity_lag_2': 0.06599907721910211, 'memory_capacity_lag_3': 0.060443889020996934, 'memory_capacity_lag_4': 0.06727038137614727}
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.058903 std=1.256924
+END A step 4
+START A step 5 byte=0xaa
+Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.054256 std=2.349776
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.026417 std=2.350255
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.030217 std=2.350209
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.025664 std=2.350263
+END B step 1
+START B step 2 byte=0xff
+[SWEEP_POINT] run_id=20260920T063855Z_1b4cf104 carry=0.75 gain=0.6 leak=0.35 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] warm reuse (cache hit).
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.75, gain=0.6, leak=0.35, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+
+x_next (post-reservoir): mean=-0.052021 std=2.349827
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.010099 std=2.350381
+END A step 5
+START A step 6 byte=0x55
+
+x_next (post-reservoir): mean=-0.011603 std=2.350374
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.034240 std=2.350153
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.040125 std=2.350060
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.012775 std=2.350368
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=0.007426 std=1.145877
+END A step 5
+START A step 6 byte=0x55
+x_next (post-reservoir): mean=0.055338 std=2.349751
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.025140 std=1.246878x_next (post-reservoir): mean=-0.054900 std=2.349761
+END B step 8
+START B step 9 byte=0xaa
+x_next (post-reservoir): mean=0.028947 std=2.350225
+END B step 2
+START B step 3 byte=0x0
+
+x_next (post-reservoir): mean=0.059038 std=2.349661
+END A step 2
+START A step 3 byte=0xaa
+[COMPONENTS] cached for this container.
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.027237 std=2.350245
+mesh_out: mean=-0.025140 std=1.246878END B step 3
+START B step 4 byte=0x55
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.15, gain=0.6, leak=0.2, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+
+x_next (post-reservoir): mean=0.043263 std=2.350005
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+
+x_next (post-reservoir): mean=0.003892 std=2.350400
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.058070 std=2.349685
+END A step 3
+START A step 4 byte=0x55
+END A step 6
+START A step 7 byte=0xaa
+
+x_next (post-reservoir): mean=0.042149 std=2.350025
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.053656 std=2.349790
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.033296 std=2.350167
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.040192 std=2.350059
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565x_next (post-reservoir): mean=-0.054663 std=2.349767
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9830852590109173, 'memory_capacity_lag_1': 0.04120307418174649, 'memory_capacity_lag_2': 0.038063559810527496, 'memory_capacity_lag_3': 0.04094769413966466, 'memory_capacity_lag_4': 0.037757553975097835}
+[SWEEP_POINT] run_id=20260920T063856Z_47becf5a carry=0.15 gain=0.6 leak=0.1 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] warm reuse (cache hit).
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.15, gain=0.6, leak=0.1, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+x_next (post-reservoir): mean=-0.005200 std=2.350397
+END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.031273 std=2.350195
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.024825 std=2.350272
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.016208 std=2.350347
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.063117 std=2.349555
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.002158 std=2.350402
+END A step 7
+START A step 8 byte=0x55
+x_next (post-reservoir): mean=0.054730 std=2.349766
+END A step 4
+START A step 5 byte=0xaa
+
+x_next (post-reservoir): mean=0.046668 std=2.349940
+END A step 2
+START A step 3 byte=0xaa
+x_next (post-reservoir): mean=0.038950 std=2.350080
+END B step 1
+START B step 2 byte=0xff
+END A step 0
+START A step 1 byte=0xaa
+
+x_next (post-reservoir): mean=0.028077 std=2.350235
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=0.007426 std=1.145877mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.018275 std=2.350332
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.053621 std=2.349791
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.044505 std=2.349982
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.041274 std=2.350040
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.032400 std=2.350180
+END B step 6
+START B step 7 byte=0x0
+
+x_next (post-reservoir): mean=0.018195 std=2.350332
+END A step 8
+START A step 9 byte=0xaa
+x_next (post-reservoir): mean=0.062331 std=2.349576
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.050189 std=2.349867END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.024419 std=2.350276
+END A step 3
+START A step 4 byte=0x55
+
+x_next (post-reservoir): mean=-0.003543 std=2.350400
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=0.007426 std=1.145877mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.016873 std=2.350342mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.015987 std=2.350349
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.018164 std=2.350333
+END B step 7
+START B step 8 byte=0x55
+
+END A step 6
+START A step 7 byte=0xaa
+
+x_next (post-reservoir): mean=-0.013280 std=2.350365
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878
+
+x_next (post-reservoir): mean=0.059155 std=2.349658
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.013464 std=2.350364
+END A step 4
+START A step 5 byte=0xaa
+
+END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.054977 std=2.349760mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.012024 std=2.350372
+x_next (post-reservoir): mean=0.037456 std=2.350104
+END A step 4
+START A step 5 byte=0xaa
+
+x_next (post-reservoir): mean=-0.004907 std=2.350398
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.048972 std=2.349893
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.006519 std=2.350394
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.035070 std=2.350141
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.045485 std=2.349963
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.025140 std=1.246878
+
+x_next (post-reservoir): mean=0.058199 std=2.349682
+END A step 3
+START A step 4 byte=0x55
+x_next (post-reservoir): mean=-0.042917 std=2.350011
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.048237 std=2.349908
+END B step 8
+START B step 9 byte=0xaa
+x_next (post-reservoir): mean=0.010210 std=2.350381
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=nan std=nan
+x_next (post-reservoir): mean=nan std=nanEND A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.010253 std=2.350381
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9836186986220511, 'memory_capacity_lag_1': 0.02859738331876303, 'memory_capacity_lag_2': 0.02759374610872732, 'memory_capacity_lag_3': 0.027470814995467663, 'memory_capacity_lag_4': 0.026484464600798674}
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.053254 std=2.349799
+END B step 1
+START B step 2 byte=0xff
+x_next (post-reservoir): mean=0.003748 std=2.350400
+END B step 5
+START B step 6 byte=0xff
+
+Step A 0: non-finite, terminating stream
+START B step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.054896 std=2.349762
+END A step 4
+START A step 5 byte=0xaa
+x_next (post-reservoir): mean=0.029423 std=2.350219
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.044195 std=2.349987
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.028195 std=2.350234mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.000752 std=2.350403
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=0.007426 std=1.145877
+mesh_out: mean=-0.007684 std=1.229565[SWEEP_POINT] run_id=20260920T063857Z_1c522292 carry=0.2 gain=0.6 leak=0.1 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] warm reuse (cache hit).
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.2, gain=0.6, leak=0.1, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=2026-09-20T06:34:40 <<<
+START A step 0 byte=0x55
+mesh_out: mean=0.007426 std=1.145877
+mesh_out: mean=nan std=nan
+
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.053800 std=2.349787
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.027591 std=2.350241
+END B step 1
+START B step 2 byte=0xff
+x_next (post-reservoir): mean=nan std=nan
+Step B 0: non-finite, terminating stream
+Fading memory diagnostics: {}
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.063044 std=2.349557
+x_next (post-reservoir): mean=-0.046450 std=2.349944
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9471504813746402, 'memory_capacity_lag_1': 0.05768853006884456, 'memory_capacity_lag_2': 0.057378013644160494, 'memory_capacity_lag_3': 0.05339908621766988, 'memory_capacity_lag_4': 0.05823331870487891}
+x_next (post-reservoir): mean=0.006258 std=2.350395
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.012225 std=2.350371
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565x_next (post-reservoir): mean=0.054649 std=2.349767
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.025815 std=2.350261
+END A step 7
+START A step 8 byte=0x55
+
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.001604 std=2.350402
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.016738 std=2.350343
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=0.007426 std=1.145877mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.050406 std=2.349862
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.062250 std=2.349578
+END B step 1
+
+x_next (post-reservoir): mean=0.040837 std=2.350048
+END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.009631 std=2.350383
+END A step 8
+START A step 9 byte=0xaa
+x_next (post-reservoir): mean=0.011517 std=2.350375
+END A step 1
+START A step 2 byte=0x55
+x_next (post-reservoir): mean=0.019281 std=2.350324
+END A step 8
+START A step 9 byte=0xaa
+
+x_next (post-reservoir): mean=0.029142 std=2.350222
+END B step 2
+START B step 3 byte=0x0
+START B step 2 byte=0xff
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.062981 std=2.349559
+END B step 2
+START B step 3 byte=0x0
+x_next (post-reservoir): mean=-0.023761 std=2.350283
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.008823 std=2.350386
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.014095 std=2.350361
+END B step 3
+START B step 4 byte=0x55
+
+x_next (post-reservoir): mean=0.049203 std=2.349888
+END A step 7
+START A step 8 byte=0x55
+x_next (post-reservoir): mean=0.034156 std=2.350155
+END B step 4
+START B step 5 byte=0xaa
+x_next (post-reservoir): mean=0.017083 std=2.350341
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.024650 std=2.350274
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9650782754546717, 'memory_capacity_lag_1': 0.04676165524870157, 'memory_capacity_lag_2': 0.04571643425151706, 'memory_capacity_lag_3': 0.04427349527695162, 'memory_capacity_lag_4': 0.045683966076467186}
+
+x_next (post-reservoir): mean=-0.010971 std=2.350377
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.008091 std=2.350389
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.045753 std=2.349957
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.032174 std=2.350183
+x_next (post-reservoir): mean=0.056256 std=2.349730
+END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.044476 std=2.349982
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.043263 std=2.350005
+END B step 0
+START B step 1 byte=0xaa
+
+x_next (post-reservoir): mean=0.055338 std=2.349751
+END B step 0
+START B step 1 byte=0xaa
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.053108 std=2.349802
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.053656 std=2.349790
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.040192 std=2.350059
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=0.007426 std=1.145877
+mesh_out: mean=-0.007684 std=1.229565
+
+x_next (post-reservoir): mean=0.063117 std=2.349555
+END B step 0
+START B step 1 byte=0xaa
+x_next (post-reservoir): mean=0.033274 std=2.350167
+END B step 6
+START B step 7 byte=0x0
+END B step 1
+START B step 2 byte=0xff
+END B step 1
+START B step 2 byte=0xff
+mesh_out: mean=-0.025140 std=1.246878mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.062331 std=2.349576
+END B step 1
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.005410 std=2.350397
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.004674 std=2.350398
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.002026 std=2.350402
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.055024 std=2.349759
+END B step 2
+START B step 3 byte=0x0
+x_next (post-reservoir): mean=0.052178 std=2.349823
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.052772 std=2.349810
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.042435 std=2.350020
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.019342 std=2.350323START B step 2 byte=0xff
+
+x_next (post-reservoir): mean=0.007845 std=2.350390
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.006082 std=2.350395
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.007633 std=2.350390
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.041518 std=2.350036
+mesh_out: mean=-0.058903 std=1.256924mesh_out: mean=0.007426 std=1.145877
+
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+
+x_next (post-reservoir): mean=0.018941 std=2.350327
+END B step 3
+START B step 4 byte=0x55
+x_next (post-reservoir): mean=0.063055 std=2.349557
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.058903 std=1.256924
+mesh_out: mean=-0.025140 std=1.246878
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.013293 std=2.350365
+
+x_next (post-reservoir): mean=0.001304 std=2.350403
+END A step 7
+START A step 8 byte=0x55
+x_next (post-reservoir): mean=0.045897 std=2.349955
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.056398 std=2.349726
+END B step 3
+START B step 4 byte=0x55
+x_next (post-reservoir): mean=0.034980 std=2.350143
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.008787 std=2.350387
+END B step 4
+START B step 5 byte=0xaa
+END B step 8
+START B step 9 byte=0xaa
+x_next (post-reservoir): mean=-0.006997 std=2.350393
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.042722 std=2.350015
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.001293 std=2.350403
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.033038 std=2.350171mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.053284 std=2.349799mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.011533 std=2.350375
+
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=-0.007684 std=1.229565
+END B step 4
+START B step 5 byte=0xaa
+x_next (post-reservoir): mean=0.041721 std=2.350033
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9953690673175611, 'memory_capacity_lag_1': 0.012743641463059344, 'memory_capacity_lag_2': 0.013009353269202014, 'memory_capacity_lag_3': 0.013453116106307682, 'memory_capacity_lag_4': 0.01108098603435792}
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9841853976249695, 'memory_capacity_lag_1': 0.02788177838450984, 'memory_capacity_lag_2': 0.026892004353511665, 'memory_capacity_lag_3': 0.02678779181202545, 'memory_capacity_lag_4': 0.025743861129740253}
+
+x_next (post-reservoir): mean=0.006027 std=2.350395
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=0.007426 std=1.145877
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.001981 std=2.350402
+END A step 9
+START B step 0 byte=0x55
+END B step 7x_next (post-reservoir): mean=0.034112 std=2.350155
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.008367 std=2.350388
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.012225 std=2.350371
+END B step 0
+START B step 1 byte=0xaa
+
+x_next (post-reservoir): mean=0.052364 std=2.349819
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=-0.058903 std=1.256924
+START B step 8 byte=0x55
+mesh_out: mean=0.007426 std=1.145877
+mesh_out: mean=-0.058903 std=1.256924
+
+x_next (post-reservoir): mean=0.020472 std=2.350314
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.011517 std=2.350375
+END B step 1
+START B step 2 byte=0xff
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.012273 std=2.350371
+END B step 8
+START B step 9 byte=0xaa
+x_next (post-reservoir): mean=0.052953 std=2.349806
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.025140 std=1.246878x_next (post-reservoir): mean=-0.013934 std=2.350362
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.058903 std=1.256924
+mesh_out: mean=0.007426 std=1.145877
+
+x_next (post-reservoir): mean=0.014514 std=2.350358
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.021021 std=2.350309
+END B step 8
+START B step 9 byte=0xaa
+x_next (post-reservoir): mean=0.046147 std=2.349950
+END B step 7
+START B step 8 byte=0x55
+x_next (post-reservoir): mean=0.012297 std=2.350371
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.007684 std=1.229565
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.043005 std=2.350009
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=0.005803 std=2.350396
+END B step 3
+START B step 4 byte=0x55
+
+x_next (post-reservoir): mean=0.012767 std=2.350368
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.984725086312545, 'memory_capacity_lag_1': 0.027188233295945746, 'memory_capacity_lag_2': 0.02621235077579816, 'memory_capacity_lag_3': 0.026124778395409092, 'memory_capacity_lag_4': 0.025026729883393273}
+x_next (post-reservoir): mean=-0.013487 std=2.350364
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9819432277428476, 'memory_capacity_lag_1': 0.0350739727482984, 'memory_capacity_lag_2': 0.03566287990866436, 'memory_capacity_lag_3': 0.035523176193237305, 'memory_capacity_lag_4': 0.03750306699657813}
+
+x_next (post-reservoir): mean=-0.022080 std=2.350299
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9667124277666995, 'memory_capacity_lag_1': 0.045499300584197044, 'memory_capacity_lag_2': 0.04439600017697861, 'memory_capacity_lag_3': 0.04315273145980695, 'memory_capacity_lag_4': 0.04427673055033665}
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=0.003160 std=2.350401
+mesh_out: mean=-0.007684 std=1.229565
+END B step 4
+START B step 5 byte=0xaa
+x_next (post-reservoir): mean=0.042014 std=2.350027
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9954533984786585, 'memory_capacity_lag_1': 0.012643510696331137, 'memory_capacity_lag_2': 0.012938498687516484, 'memory_capacity_lag_3': 0.013358601095045315, 'memory_capacity_lag_4': 0.010981260798871517}
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=0.002444 std=2.350402
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=0.003222 std=2.350401
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.003241 std=2.350401
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.005791 std=2.350396
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.006467 std=2.350394
+
+Results written to /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/corridor_19pt_20260920T063900Z.csv
+
+   |p| |  carry |  leak |  sep_final |  mc_lag1 | gate_a1
+------------------------------------------------------------------------------
+0.7725 |   0.35 |  0.35 |    0.13573 |   0.0533 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.7725 |   0.65 |  0.65 |    0.14427 |   0.0752 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.7750 |   0.55 |  0.50 |    0.14489 |   0.0656 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8075 |   0.45 |  0.35 |    0.13451 |   0.0467 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8120 |   0.06 |  0.20 |    0.08314 |   0.0351 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8250 |   0.65 |  0.50 |    0.14432 |   0.0635 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8300 |   0.15 |  0.20 |       None |     None | ERROR
+0.8375 |   0.75 |  0.65 |    0.14668 |   0.0668 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8425 |   0.55 |  0.35 |    0.13087 |   0.0538 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8500 |   0.25 |  0.20 |    0.07877 |   0.0412 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8700 |   0.35 |  0.20 |    0.07676 |   0.0286 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8750 |   0.75 |  0.50 |    0.14365 |   0.0577 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8775 |   0.65 |  0.35 |    0.12653 |   0.0468 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.8900 |   0.45 |  0.20 |    0.07461 |   0.0279 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9060 |   0.06 |  0.10 |    0.02467 |   0.0127 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9100 |   0.55 |  0.20 |    0.07253 |   0.0272 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9125 |   0.75 |  0.35 |    0.12366 |   0.0455 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9150 |   0.15 |  0.10 |    0.02424 |   0.0126 | GATE_A1_NUMERICAL_STABILITY_PASS
+0.9200 |   0.20 |  0.10 |    0.02423 |   0.0290 | GATE_A1_NUMERICAL_STABILITY_PASS
+Stopping app - local entrypoint completed.
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9954667781528673, 'memory_capacity_lag_1': 0.028994431621149966, 'memory_capacity_lag_2': 0.026693534455262125, 'memory_capacity_lag_3': 0.029766027432154205, 'memory_capacity_lag_4': 0.027484169739182107}
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-saEXGQ73drI26joiUJCnMA

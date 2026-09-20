@@ -1,0 +1,54 @@
+✓ Initialized. View run at https://modal.com/apps/wallacelebrun/main/ap-bjJZ9eyD6YlABgTOm2I5jW
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/sweep_reservoir_corridor.py
+├── 🔨 Created mount modal_d3_recurrent_loop.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+├── 🔨 Created mount poc_tph_forward.py
+├── 🔨 Created mount poc_quantum_step_forward.py
+├── 🔨 Created mount stitched_native_head.py
+├── 🔨 Created mount active_reservoir_params.json
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/Grok_Research_Tool/typesafe_addons
+├── 🔨 Created mount /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/models
+├── 🔨 Created function run_point_d3.
+├── 🔨 Created function run_point_epoch2_brain.
+├── 🔨 Created function run_point_tph.
+└── 🔨 Created function run_point_qstep.
+SMOKE MODE: single verification point at carry_beta=0.50
+Launching 1 corridor point(s) on Modal CPU (target=d3)...
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T10:07:57",
+  "source_sha12": "4cae28cf4a7e",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T10:07:57 sha=4cae28cf4a7e
+[SWEEP_POINT] run_id=20260920T101139Z_1b1d60d7 carry=0.5 gain=0.6 leak=0.35 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, Epoch2WideArm, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+
+Results written to /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/corridor_d3_smoke_20260920T101139Z.csv
+
+   |p| |  carry |  leak |   w_op |  sep_final |  mc_lag1 | gate_a1
+----------------------------------------------------------------------------------------
+0.8250 |   0.50 |  0.35 |   None |       None |     None | ERROR
+Stopping app - local entrypoint completed.
+✓ App completed. View run at https://modal.com/apps/wallacelebrun/main/ap-bjJZ9eyD6YlABgTOm2I5jW

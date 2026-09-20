@@ -1,0 +1,148 @@
+✓ Initialized. View run at https://modal.com/apps/wallacelebrun/main/ap-1De5H0AyKFW9G3aN3pfS6z
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/sweep_reservoir_corridor.py
+├── 🔨 Created mount modal_d3_recurrent_loop.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+├── 🔨 Created mount poc_tph_forward.py
+├── 🔨 Created mount poc_quantum_step_forward.py
+├── 🔨 Created mount stitched_native_head.py
+├── 🔨 Created mount active_reservoir_params.json
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/Grok_Research_Tool/typesafe_addons
+├── 🔨 Created mount /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/models
+├── 🔨 Created function run_point_d3.
+├── 🔨 Created function run_point_epoch2_brain.
+├── 🔨 Created function run_point_tph.
+└── 🔨 Created function run_point_qstep.
+SMOKE MODE: single verification point at carry_beta=0.50
+Launching 1 corridor point(s) on Modal CPU (target=d3)...
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "2026-09-20T10:07:57",
+  "source_sha12": "4cae28cf4a7e",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T10:07:57 sha=4cae28cf4a7e
+[SWEEP_POINT] run_id=20260920T101617Z_2e675700 carry=0.5 gain=0.6 leak=0.35 norm=rms_only inj=mesh_direct (params via function args)
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, Epoch2WideArm, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+[EPOCH2] Loading raw master from: /epoch2/quantum_epoch2_master.pt
+[EPOCH2] State tensors: 290
+[EPOCH2] coord_adapter 1536→729 initialized (small normal) — explicit bridge, NOT Epoch 2 trained head
+[COMPONENTS] cached for this container.
+Components loaded (Epoch2WideArm as wide arm).
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.5, gain=0.6, leak=0.35, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=4cae28cf4a7e MTIME=2026-09-20T10:07:57 <<<
+START A step 0 byte=0x55
+mesh_out: mean=0.093837 std=4.812076
+x_next (post-reservoir): mean=0.068161 std=2.349414
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=0.092421 std=4.822276
+x_next (post-reservoir): mean=0.059135 std=2.349659
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=0.082457 std=4.815493
+x_next (post-reservoir): mean=0.050890 std=2.349852
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=0.092421 std=4.822276
+x_next (post-reservoir): mean=0.048536 std=2.349902
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=0.091384 std=4.814211
+x_next (post-reservoir): mean=0.046915 std=2.349935
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=0.091384 std=4.819741
+x_next (post-reservoir): mean=0.046100 std=2.349951
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=0.089190 std=4.812708
+x_next (post-reservoir): mean=0.045085 std=2.349970
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=0.099644 std=4.815880
+x_next (post-reservoir): mean=0.047002 std=2.349933
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=0.095922 std=4.809912
+x_next (post-reservoir): mean=0.047107 std=2.349931
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=0.089300 std=4.821843
+x_next (post-reservoir): mean=0.045715 std=2.349958
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=0.093837 std=4.812076
+x_next (post-reservoir): mean=0.068161 std=2.349414
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=0.092421 std=4.822276
+x_next (post-reservoir): mean=0.059135 std=2.349659
+END B step 1
+START B step 2 byte=0xff
+mesh_out: mean=0.080777 std=4.815370
+x_next (post-reservoir): mean=0.050261 std=2.349865
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=0.086914 std=4.817901
+x_next (post-reservoir): mean=0.046417 std=2.349944
+END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=0.091384 std=4.814211
+x_next (post-reservoir): mean=0.045780 std=2.349957
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=0.091384 std=4.819741
+x_next (post-reservoir): mean=0.045494 std=2.349962
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=0.087508 std=4.812628
+x_next (post-reservoir): mean=0.044134 std=2.349988
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=0.094138 std=4.811625
+x_next (post-reservoir): mean=0.044712 std=2.349977
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=0.095922 std=4.809912
+x_next (post-reservoir): mean=0.045881 std=2.349955
+END B step 8
+START B step 9 byte=0xaa
+mesh_out: mean=0.089300 std=4.821843
+
+Results written to /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/corridor_d3_smoke_20260920T101629Z.csv
+
+   |p| |  carry |  leak |   w_op |  sep_final |  mc_lag1 | gate_a1
+----------------------------------------------------------------------------------------
+0.8250 |   0.50 |  0.35 | 1.3625 |    0.00001 |   0.0318 | GATE_A1_NUMERICAL_STABILITY_PASS
+x_next (post-reservoir): mean=0.045061 std=2.349971
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9910988776307357, 'memory_capacity_lag_1': 0.0317877753833799, 'memory_capacity_lag_2': 0.03337667965226703, 'memory_capacity_lag_3': 0.03458409011363983, 'memory_capacity_lag_4': 0.035087343014311045}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at https://modal.com/apps/wallacelebrun/main/ap-1De5H0AyKFW9G3aN3pfS6z

@@ -1,0 +1,35 @@
+{
+  "sweep": "corridor_d3_smoke",
+  "generated_at": "2026-09-20T10:11:27.248690+00:00",
+  "target": "d3",
+  "grid": [
+    [
+      0.5,
+      0.35,
+      0.6
+    ]
+  ],
+  "results": [
+    {
+      "carry_beta": 0.5,
+      "leak_lambda": 0.35,
+      "input_gain": 0.6,
+      "pole": 0.825,
+      "target": "d3",
+      "run_id": "",
+      "norm_mode": "rms_only",
+      "gate_a1": "ERROR",
+      "final_separation": null,
+      "mean_separation": null,
+      "lag1_cosine_mean": null,
+      "mc_lag1": null,
+      "mc_lag4": null,
+      "last_rms": null,
+      "elapsed_s": null,
+      "gpu": null,
+      "params_source": null,
+      "mesh_w_op_norm": null,
+      "error": "^^^^^^^^^^^^^^^^^^\n  File \"/root/modal_d3_recurrent_loop.py\", line 682, in run_b1_probe_with_explicit_params\n    report = experiment(run_id)\n             ^^^^^^^^^^^^^^^^^^\n  File \"/root/modal_d3_recurrent_loop.py\", line 739, in experiment\n    tree_funcs, epoch2_arm, mesh_weights = _load_components_cached()\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/modal_d3_recurrent_loop.py\", line 644, in _load_components_cached\n    load_epoch2_wide_arm(),\n    ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/modal_d3_recurrent_loop.py\", line 295, in load_epoch2_wide_arm\n    raise FileNotFoundError(f'Epoch 2 master checkpoint not found. Tried: {ckpt_candidates}')\nFileNotFoundError: Epoch 2 master checkpoint not found. Tried: [PosixPath('/epoch2/quantum_epoch2_master.pt'), PosixPath('/weights/quantum_epoch2_master.pt'), PosixPath('/weights/epoch2/quantum_epoch_2.pt'), PosixPath('/weights/epoch2/quantum_epoch2_master.pt'), PosixPath('/home/ai-conceptions/workspace/quantum_epoch2_master.pt'), PosixPath('/home/ai-conceptions/workspace/01_Weights/quantum_epoch_2.pt'), PosixPath('/home/ai-conceptions/workspace/quantum-mesh/ai-model-testing/Model_5/quantum_epoch2_master.pt')]\n"
+    }
+  ]
+}

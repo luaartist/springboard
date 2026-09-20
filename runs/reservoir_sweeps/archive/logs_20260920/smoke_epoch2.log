@@ -1,0 +1,104 @@
+✓ Initialized. View run at https://modal.com/apps/wallacelebrun/main/ap-KXa0u34X0FDr6EeOIMDO7i
+Building image im-Spb9rPvybdH6aiAOqLnjjr
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 557.66ms
+
+Built image im-Spb9rPvybdH6aiAOqLnjjr in 2.11s
+
+
+Building image im-4EhY9WMw2NSKwM4zMxWZJl
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 552.10ms
+
+Built image im-4EhY9WMw2NSKwM4zMxWZJl in 1.25s
+
+
+Building image im-b7ZhwTsVqAEgRHel4RdVPg
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 354.47ms
+
+Built image im-b7ZhwTsVqAEgRHel4RdVPg in 1.09s
+
+
+Building image im-wtYu0TBB8HlxP0sQ0XHVbg
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 504.36ms
+
+Built image im-wtYu0TBB8HlxP0sQ0XHVbg in 1.12s
+
+
+Building image im-THT5STp4NtVaLiU06iqs1C
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 1.33s
+
+Built image im-THT5STp4NtVaLiU06iqs1C in 2.28s
+
+
+Building image im-Pk9WBKbNdS6mRX5AHHywbj
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 486.44ms
+
+Built image im-Pk9WBKbNdS6mRX5AHHywbj in 1.36s
+
+
+Building image im-KbvNRLwwYIUE5AdMxeM6QQ
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 608.39ms
+
+Built image im-KbvNRLwwYIUE5AdMxeM6QQ in 2.38s
+
+
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/sweep_reservoir_corridor.py
+├── 🔨 Created mount modal_d3_recurrent_loop.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+├── 🔨 Created mount poc_tph_forward.py
+├── 🔨 Created mount poc_quantum_step_forward.py
+├── 🔨 Created mount stitched_native_head.py
+├── 🔨 Created mount active_reservoir_params.json
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/Grok_Research_Tool/typesafe_addons
+├── 🔨 Created mount /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/models
+├── 🔨 Created function run_point_d3.
+├── 🔨 Created function run_point_epoch2_brain.
+├── 🔨 Created function run_point_tph.
+└── 🔨 Created function run_point_qstep.
+SMOKE MODE: single verification point at carry_beta=0.50
+Launching 1 corridor point(s) on Modal CPU (target=epoch2_brain)...
+
+Results written to /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/corridor_epoch2_brain_smoke_20260920T094038Z.csv
+
+   |p| |  carry |  leak |   w_op |  sep_final |  mc_lag1 | gate_a1
+----------------------------------------------------------------------------------------
+0.8250 |   0.50 |  0.35 |   None |       None |     None | ERROR
+Stopping app - local entrypoint completed.
+✓ App completed. View run at https://modal.com/apps/wallacelebrun/main/ap-KXa0u34X0FDr6EeOIMDO7i

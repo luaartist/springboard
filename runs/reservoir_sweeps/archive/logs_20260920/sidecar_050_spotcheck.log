@@ -1,0 +1,201 @@
+nohup: ignoring input
+[SIDECAR] Loaded from /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/active_reservoir_params.json",
+  "sidecar_loaded_from": "fallback",
+  "source_mtime": "2026-09-20T02:31:48",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=2026-09-20T02:31:48 sha=9dd08cd6e6fd
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-kAq7aQH3uQiJx3NkoK7Ktu
+Building image im-0Cs0H1VXRs8nndEfF6i1ot
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 517.88ms
+
+Built image im-0Cs0H1VXRs8nndEfF6i1ot in 1.32s
+
+
+Building image im-gHMtSBeajZPUU90JvW0zKD
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 847.52ms
+
+Built image im-gHMtSBeajZPUU90JvW0zKD in 1.69s
+
+
+Building image im-LFRY9LfFswURuGAfl974W2
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 700.48ms
+
+Built image im-LFRY9LfFswURuGAfl974W2 in 2.52s
+
+
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/modal_d3_recur
+│   rent_loop.py
+├── 🔨 Created mount stitched_native_head.py
+├── 🔨 Created mount active_reservoir_params.json
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/Grok_Research_
+│   Tool/typesafe_addons
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/models
+└── 🔨 Created function run_experiment.
+DURABLE_RUN_DIRECTORY=/home/ai-conceptions/workspace/springboard/runs/recurrent_d3/20260920T063451Z_2acbd4a3
+[SIDECAR] Loaded from /root/active_reservoir_params.json: {'INJECTION_POINT': 'mesh_direct', 'CARRY_BETA': 0.5, 'INPUT_GAIN': 0.6, 'LEAK_LAMBDA': 0.35, 'NORM_MODE': 'rms_only', 'note': 'Sidecar-path spot-check at CARRY_BETA=0.50 — closes the verification gate.'}
+[PROVENANCE] {
+  "patch_version": "reservoir_tuning_v1_20260919",
+  "source_file_lines": 797,
+  "has_unified_reservoir_update": true,
+  "sidecar_path": "/root/active_reservoir_params.json",
+  "sidecar_present_at_import": true,
+  "sidecar_resolved_path": "/root/active_reservoir_params.json",
+  "sidecar_loaded_from": "primary",
+  "source_mtime": "1970-01-01T00:00:00",
+  "source_sha12": "9dd08cd6e6fd",
+  "loaded_params": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.5,
+    "INPUT_GAIN": 0.6,
+    "LEAK_LAMBDA": 0.35,
+    "NORM_MODE": "rms_only"
+  }
+}
+[PROVENANCE] PATCH_VERSION=reservoir_tuning_v1_20260919 source_mtime=1970-01-01T00:00:00 sha=9dd08cd6e6fd
+[RUNTIME_PROVENANCE] report seeded with code_provenance for reservoir_tuning_v1_20260919
+Loading components (cached after first call in this container)...
+[COMPONENTS] cold load (trees, TPH+stitched head, mesh)...
+Checking if path exists: True
+Path size: 97054705
+Found 400 tree functions
+Contents of /weights: [PosixPath('/weights/01_base_checkpoints'), PosixPath('/weights/02_frozen_head_small_curriculum'), PosixPath('/weights/03_unfrozen_blocks_small_curriculum'), PosixPath('/weights/04_frozen_head_large_curriculum'), PosixPath('/weights/05_training_scripts'), PosixPath('/weights/06_evaluation_framework'), PosixPath('/weights/README.md'), PosixPath('/weights/__pycache__'), PosixPath('/weights/configuration_tph.py'), PosixPath('/weights/hybrid_model.py'), PosixPath('/weights/manifest.json'), PosixPath('/weights/model-001.safetensors'), PosixPath('/weights/model.py'), PosixPath('/weights/model.safetensors'), PosixPath('/weights/modeling_tph.py'), PosixPath('/weights/stitched_model.safetensors'), PosixPath('/weights/submission.py'), PosixPath('/weights/swarm_adapters.pt'), PosixPath('/weights/swarm_adapters_52digits.pt')]
+Debug: position/embedding related keys: ['position_embedding.weight', 'token_embedding.weight']
+Debug: TPH model state dict keys with ln_f: ['ln_f.bias', 'ln_f.weight']
+DEBUG: State dict loaded
+Missing keys: ['position_embedding', 'temporal_weights', 'output_projection.weight', 'output_projection.bias']
+Initialized arithmetic_head.weight with small normal (no native 729 tensor found)
+arithmetic_head.weight initialized with small normal after to_empty (no native 729 tensor)
+[COMPONENTS] cached for this container.
+Components loaded.
+Running Track B.1 Continuous Stream Automata probe (input-driven)...
+Stream A (nominal): ['0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa', '0x55', '0xaa']
+Stream B (anomaly): ['0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa', '0xff', '0x0', '0x55', '0xaa']
+Using reservoir params: carry=0.5, gain=0.6, leak=0.35, norm=rms_only
+[DIAG] PATCH_VERSION=reservoir_tuning_v1_20260919 INJECTION_POINT=mesh_direct sidecar_exists=True resolved=/root/active_reservoir_params.json loaded_from=primary
+[DIAG] Will compute fading_memory_diagnostics after streams; states will be collected for lag-k analysis.
+>>> RESERVOIR_PATCH_ACTIVE: unified_leaky_update + fading_diagnostics + provenance_v1 <<<
+>>> SOURCE_SHA12=9dd08cd6e6fd MTIME=1970-01-01T00:00:00 <<<
+START A step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.014323 std=2.350359
+END A step 0
+START A step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.016865 std=2.350342
+END A step 1
+START A step 2 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.024361 std=2.350277
+END A step 2
+START A step 3 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.025698 std=2.350262
+END A step 3
+START A step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.031655 std=2.350190
+END A step 4
+START A step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.031679 std=2.350189
+END A step 5
+START A step 6 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.036514 std=2.350119
+END A step 6
+START A step 7 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.035452 std=2.350136
+END A step 7
+START A step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.039586 std=2.350069
+END A step 8
+START A step 9 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.037737 std=2.350100
+END A step 9
+START B step 0 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.014323 std=2.350359
+END B step 0
+START B step 1 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.016865 std=2.350342
+END B step 1
+START B step 2 byte=0xff
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.013681 std=2.350363
+END B step 2
+START B step 3 byte=0x0
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.038330 std=2.350090
+END B step 3
+START B step 4 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.043787 std=2.349995
+END B step 4
+START B step 5 byte=0xaa
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.044218 std=2.349987
+END B step 5
+START B step 6 byte=0xff
+mesh_out: mean=0.007426 std=1.145877
+x_next (post-reservoir): mean=-0.039410 std=2.350073
+END B step 6
+START B step 7 byte=0x0
+mesh_out: mean=-0.058903 std=1.256924
+x_next (post-reservoir): mean=-0.060942 std=2.349612
+END B step 7
+START B step 8 byte=0x55
+mesh_out: mean=-0.025140 std=1.246878
+x_next (post-reservoir): mean=-0.063516 std=2.349544
+END B step 8
+START B step 9 byte=0xaa
+{
+  "run_id": "20260920T063451Z_2acbd4a3",
+  "status": "COMPLETED",
+  "steps_completed": 20
+}
+Stopping app - local entrypoint completed.
+mesh_out: mean=-0.007684 std=1.229565
+x_next (post-reservoir): mean=-0.061585 std=2.349596
+END B step 9
+Fading memory diagnostics: {'lag1_cosine_mean': 0.9622615732644734, 'memory_capacity_lag_1': 0.05823111151786227, 'memory_capacity_lag_2': 0.057632534001539976, 'memory_capacity_lag_3': 0.055806306026437706, 'memory_capacity_lag_4': 0.05960479892382864}
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-kAq7aQH3uQiJx3NkoK7Ktu

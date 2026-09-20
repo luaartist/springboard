@@ -1,0 +1,50 @@
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-beCjcI49lvRq09EW66GTDe
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/sweep_reservoi
+│   r_corridor.py
+├── 🔨 Created mount modal_d3_recurrent_loop.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+├── 🔨 Created mount poc_tph_forward.py
+├── 🔨 Created mount poc_quantum_step_forward.py
+├── 🔨 Created mount stitched_native_head.py
+├── 🔨 Created mount active_reservoir_params.json
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/Grok_Research_
+│   Tool/typesafe_addons
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/models
+├── 🔨 Created function run_point_d3.
+├── 🔨 Created function run_point_epoch2_brain.
+├── 🔨 Created function run_point_tph.
+└── 🔨 Created function run_point_qstep.
+Launching 19 corridor point(s) on Modal CPU (target=tph)...
+
+Results written to /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/corridor_tph_19pt_20260920T094926Z.csv
+
+   |p| |  carry |  leak |   w_op |  sep_final |  mc_lag1 | gate_a1
+----------------------------------------------------------------------------------------
+0.7725 |   0.35 |  0.35 |   None |       None |     None | ERROR
+0.7725 |   0.65 |  0.65 |   None |       None |     None | ERROR
+0.7750 |   0.55 |  0.50 |   None |       None |     None | ERROR
+0.8075 |   0.45 |  0.35 |   None |       None |     None | ERROR
+0.8120 |   0.06 |  0.20 |   None |       None |     None | ERROR
+0.8250 |   0.65 |  0.50 |   None |       None |     None | ERROR
+0.8300 |   0.15 |  0.20 |   None |       None |     None | ERROR
+0.8375 |   0.75 |  0.65 |   None |       None |     None | ERROR
+0.8425 |   0.55 |  0.35 |   None |       None |     None | ERROR
+0.8500 |   0.25 |  0.20 |   None |       None |     None | ERROR
+0.8700 |   0.35 |  0.20 |   None |       None |     None | ERROR
+0.8750 |   0.75 |  0.50 |   None |       None |     None | ERROR
+0.8775 |   0.65 |  0.35 |   None |       None |     None | ERROR
+0.8900 |   0.45 |  0.20 |   None |       None |     None | ERROR
+0.9060 |   0.06 |  0.10 |   None |       None |     None | ERROR
+0.9100 |   0.55 |  0.20 |   None |       None |     None | ERROR
+0.9125 |   0.75 |  0.35 |   None |       None |     None | ERROR
+0.9150 |   0.15 |  0.10 |   None |       None |     None | ERROR
+0.9200 |   0.20 |  0.10 |   None |       None |     None | ERROR
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-beCjcI49lvRq09EW66GTDe
