@@ -1,0 +1,449 @@
+{
+  "artifact_identity_reference": {
+    "index_sha256": "089cffbe22cc88b5638fe1b0aad1dc30a8e7efd9098c0a9d90793d87cc23042b",
+    "prior_result_sha256": "21067869e20a0b2f3dea98ef25f6faab46954c0bd16285f151fb28a275816f81",
+    "prior_run_id": "20260919T030808Z",
+    "shard_sha256": {
+      "model-00001-of-00004.safetensors": "f8f5a8a0d7bff108a48abec55cba1edf3f7f44530b84fbaa072535a999efd883",
+      "model-00002-of-00004.safetensors": "01f36c855cbc01678f75da60fd7885fd72d81b9a76efeaa1804e184f5d191398",
+      "model-00003-of-00004.safetensors": "d1e77839d5582906a1aee8bc786972342818be1ed5851480e333d80a96838840",
+      "model-00004-of-00004.safetensors": "7e6511857db6e377cb277222fbbba78f1bd696942e4322ce1a0c5d5fd2d17bed"
+    }
+  },
+  "bounded_samples": {
+    "model-00001-of-00004.safetensors": [
+      {
+        "dtype": "torch.float32",
+        "key": "instance.0.variant.0.layer.0.ff1.bias",
+        "numel": 2048,
+        "rank": 1,
+        "shape": [
+          2048
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.0.variant.0.layer.0.ff1.weight",
+        "numel": 1048576,
+        "rank": 2,
+        "shape": [
+          2048,
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.0.variant.0.layer.0.ff2.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.0.variant.0.layer.0.ff2.weight",
+        "numel": 1048576,
+        "rank": 2,
+        "shape": [
+          512,
+          2048
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.0.variant.0.layer.0.gate.bias",
+        "numel": 729,
+        "rank": 1,
+        "shape": [
+          729
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.99.variant.2.layer.5.mixer.weight",
+        "numel": 373248,
+        "rank": 2,
+        "shape": [
+          512,
+          729
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.99.variant.2.layer.5.norm1.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.99.variant.2.layer.5.norm1.weight",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.99.variant.2.layer.5.norm2.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.99.variant.2.layer.5.norm2.weight",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      }
+    ],
+    "model-00002-of-00004.safetensors": [
+      {
+        "dtype": "torch.float32",
+        "key": "instance.184.variant.0.layer.0.ff1.bias",
+        "numel": 2048,
+        "rank": 1,
+        "shape": [
+          2048
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.184.variant.0.layer.0.ff1.weight",
+        "numel": 1048576,
+        "rank": 2,
+        "shape": [
+          2048,
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.184.variant.0.layer.0.ff2.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.184.variant.0.layer.0.ff2.weight",
+        "numel": 1048576,
+        "rank": 2,
+        "shape": [
+          512,
+          2048
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.184.variant.0.layer.0.gate.bias",
+        "numel": 729,
+        "rank": 1,
+        "shape": [
+          729
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.367.variant.2.layer.5.mixer.weight",
+        "numel": 373248,
+        "rank": 2,
+        "shape": [
+          512,
+          729
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.367.variant.2.layer.5.norm1.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.367.variant.2.layer.5.norm1.weight",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.367.variant.2.layer.5.norm2.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.367.variant.2.layer.5.norm2.weight",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      }
+    ],
+    "model-00003-of-00004.safetensors": [
+      {
+        "dtype": "torch.float32",
+        "key": "instance.368.variant.0.layer.0.ff1.bias",
+        "numel": 2048,
+        "rank": 1,
+        "shape": [
+          2048
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.368.variant.0.layer.0.ff1.weight",
+        "numel": 1048576,
+        "rank": 2,
+        "shape": [
+          2048,
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.368.variant.0.layer.0.ff2.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.368.variant.0.layer.0.ff2.weight",
+        "numel": 1048576,
+        "rank": 2,
+        "shape": [
+          512,
+          2048
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.368.variant.0.layer.0.gate.bias",
+        "numel": 729,
+        "rank": 1,
+        "shape": [
+          729
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.551.variant.2.layer.5.mixer.weight",
+        "numel": 373248,
+        "rank": 2,
+        "shape": [
+          512,
+          729
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.551.variant.2.layer.5.norm1.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.551.variant.2.layer.5.norm1.weight",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.551.variant.2.layer.5.norm2.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.551.variant.2.layer.5.norm2.weight",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      }
+    ],
+    "model-00004-of-00004.safetensors": [
+      {
+        "dtype": "torch.float32",
+        "key": "instance.552.variant.0.layer.0.ff1.bias",
+        "numel": 2048,
+        "rank": 1,
+        "shape": [
+          2048
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.552.variant.0.layer.0.ff1.weight",
+        "numel": 1048576,
+        "rank": 2,
+        "shape": [
+          2048,
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.552.variant.0.layer.0.ff2.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.552.variant.0.layer.0.ff2.weight",
+        "numel": 1048576,
+        "rank": 2,
+        "shape": [
+          512,
+          2048
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.552.variant.0.layer.0.gate.bias",
+        "numel": 729,
+        "rank": 1,
+        "shape": [
+          729
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.728.variant.2.layer.5.mixer.weight",
+        "numel": 373248,
+        "rank": 2,
+        "shape": [
+          512,
+          729
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.728.variant.2.layer.5.norm1.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.728.variant.2.layer.5.norm1.weight",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.728.variant.2.layer.5.norm2.bias",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dtype": "torch.float32",
+        "key": "instance.728.variant.2.layer.5.norm2.weight",
+        "numel": 512,
+        "rank": 1,
+        "shape": [
+          512
+        ]
+      }
+    ]
+  },
+  "comparisons": {
+    "duplicate_count": 0,
+    "duplicate_keys_across_shards": [],
+    "missing_count": 0,
+    "missing_from_observed": [],
+    "missing_shard_count": 0,
+    "missing_shards": [],
+    "orphan_count": 0,
+    "orphan_keys": [],
+    "unindexed_count": 0,
+    "unindexed_in_shards": [],
+    "wrong_assignment_count": 0,
+    "wrong_shard_assignment": []
+  },
+  "errors": [],
+  "modal_app_id": "ta-01M2W24AMXD6YZBMZ56FPFQ6XR",
+  "mount_path": "/vol/quantum_mesh",
+  "per_shard": {
+    "model-00001-of-00004.safetensors": {
+      "expected_from_index": 13248,
+      "observed_count": 13248
+    },
+    "model-00002-of-00004.safetensors": {
+      "expected_from_index": 13248,
+      "observed_count": 13248
+    },
+    "model-00003-of-00004.safetensors": {
+      "expected_from_index": 13248,
+      "observed_count": 13248
+    },
+    "model-00004-of-00004.safetensors": {
+      "expected_from_index": 12744,
+      "observed_count": 12744
+    }
+  },
+  "run_id": "20260919T052725Z",
+  "status": "MESH_WEIGHT_MAP_CONSISTENCY_PASS",
+  "summary": {
+    "indexed_key_count": 52488,
+    "observed_key_total": 52488,
+    "pass": true,
+    "total_comparisons_checked": 6,
+    "unique_shards_referenced": 4,
+    "weight_map_metadata": {
+      "mesh_topology": {
+        "group": "H(Z/9Z)",
+        "instances": 729,
+        "layers": 6,
+        "variants": 3
+      },
+      "total_size": 49860826592
+    }
+  },
+  "volume_name": "Quantum_Mesh"
+}

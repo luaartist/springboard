@@ -1,0 +1,2 @@
+run_id,pole,carry_beta,leak_lambda,input_gain,norm_mode,gate_a1,final_separation,mean_separation,lag1_cosine_mean,mc_lag1,mc_lag4,last_rms,elapsed_s,gpu,params_source,error
+20260920T063458Z_46ffe0c0,0.825,0.5,0.35,0.6,rms_only,GATE_A1_NUMERICAL_STABILITY_PASS,0.13227558135986328,0.08737810254096985,0.9620370770755567,0.04758619166616546,0.04922788206022233,2.3499999046325684,16.328974728000002,CPU,function_args_v1,

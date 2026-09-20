@@ -1,0 +1,8 @@
+{
+  "modal_app_id": "ap-A8lyVp3b3t33yow4Imgv5K",
+  "modal_url": "https://modal.com/apps/wallacelebrun/main/ap-A8lyVp3b3t33yow4Imgv5K",
+  "error_message": "Volume 'quantum_mesh' not found in environment 'main'",
+  "timestamp_utc": "2026-09-18T03:27:24Z",
+  "source_branch": "recovery/quantum-mesh-identity-audit-20260918",
+  "source_commit": "6e88de3eeadeb719324e1510e25cb45fb1384885"
+}

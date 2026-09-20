@@ -1,0 +1,749 @@
+{
+  "run_id": "20260920T053545Z_e5db0a61",
+  "status": "COMPLETED",
+  "steps": [
+    {
+      "tau": 0,
+      "stream": "A",
+      "byte": 85,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.008218765258789
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.32436334277030787
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 1,
+      "stream": "A",
+      "byte": 170,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.210808753967285
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.29021420302135215
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 2,
+      "stream": "A",
+      "byte": 85,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499996662139893,
+        "entropy": 4.153005599975586
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.29995766564838844
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 3,
+      "stream": "A",
+      "byte": 170,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.204575538635254
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.2912648913738015
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 4,
+      "stream": "A",
+      "byte": 85,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.201740741729736
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.29174273273360196
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 5,
+      "stream": "A",
+      "byte": 170,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.130336284637451
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.3037788693634892
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 6,
+      "stream": "A",
+      "byte": 85,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.199127197265625
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.29218327915800346
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 7,
+      "stream": "A",
+      "byte": 170,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.073744297027588
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.3133181743700221
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 8,
+      "stream": "A",
+      "byte": 85,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.187509536743164
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.2941415847745178
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 9,
+      "stream": "A",
+      "byte": 170,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.045443058013916
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.3180887110204639
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 0,
+      "stream": "B",
+      "byte": 85,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.008218765258789
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.32436334277030787
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 1,
+      "stream": "B",
+      "byte": 170,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.210808753967285
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.29021420302135215
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 2,
+      "stream": "B",
+      "byte": 255,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.169727325439453
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.2971390044531854
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 3,
+      "stream": "B",
+      "byte": 0,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.258004188537598
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.28225880749105614
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 4,
+      "stream": "B",
+      "byte": 85,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.211822509765625
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.2900433214854504
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 5,
+      "stream": "B",
+      "byte": 170,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.19374418258667
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.29309065529102063
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 6,
+      "stream": "B",
+      "byte": 255,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.289479732513428
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.27695320104546006
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 7,
+      "stream": "B",
+      "byte": 0,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.347782135009766
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.267125583682728
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 8,
+      "stream": "B",
+      "byte": 85,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.338450908660889
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.2686984815077801
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    },
+    {
+      "tau": 9,
+      "stream": "B",
+      "byte": 170,
+      "tree_output_shape": [
+        4,
+        729
+      ],
+      "head_output_shape": [
+        4,
+        1,
+        729
+      ],
+      "mesh_output_shape": [
+        4,
+        729
+      ],
+      "telemetry": {
+        "shape": [
+          4,
+          729
+        ],
+        "finite": true,
+        "rms": 2.3499999046325684,
+        "entropy": 4.180695533752441
+      },
+      "jev_advisory": {
+        "evaluation": "stable_ground",
+        "advance": 0.29529017233238974
+      },
+      "fallback_action": "proceed_as_advised",
+      "perturbed": false
+    }
+  ],
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.4.1+cu121",
+  "seeds": [
+    7,
+    42,
+    729
+  ],
+  "code_provenance": {
+    "patch_version": "reservoir_tuning_v1_20260919",
+    "has_reservoir_update": true,
+    "has_compute_fading": true,
+    "sidecar_loaded": true,
+    "sidecar_resolved_path": "/root/active_reservoir_params.json",
+    "sidecar_loaded_from": "primary",
+    "params_at_start": {
+      "CARRY_BETA": 0.75,
+      "INPUT_GAIN": 0.55,
+      "LEAK_LAMBDA": 0.3,
+      "NORM_MODE": "rms_only"
+    }
+  },
+  "reservoir_config": {
+    "INJECTION_POINT": "mesh_direct",
+    "CARRY_BETA": 0.75,
+    "INPUT_GAIN": 0.55,
+    "LEAK_LAMBDA": 0.3,
+    "NORM_MODE": "rms_only"
+  },
+  "elapsed_s": 11.72437308,
+  "fading_memory_diagnostics": {
+    "lag1_cosine_mean": 0.9733566924145347,
+    "memory_capacity_lag_1": 0.047705533019708174,
+    "memory_capacity_lag_2": 0.044293501970565155,
+    "memory_capacity_lag_3": 0.04666117045973592,
+    "memory_capacity_lag_4": 0.043876991476281546
+  },
+  "b1": {
+    "stream_a": [
+      "0x55",
+      "0xaa",
+      "0x55",
+      "0xaa",
+      "0x55",
+      "0xaa",
+      "0x55",
+      "0xaa",
+      "0x55",
+      "0xaa"
+    ],
+    "stream_b": [
+      "0x55",
+      "0xaa",
+      "0xff",
+      "0x0",
+      "0x55",
+      "0xaa",
+      "0xff",
+      "0x0",
+      "0x55",
+      "0xaa"
+    ],
+    "separation_by_step": [
+      0.0,
+      5.960464477539063e-08,
+      0.02436196804046631,
+      0.051122844219207764,
+      0.043369412422180176,
+      0.03959000110626221,
+      0.09323334693908691,
+      0.15010100603103638,
+      0.12398052215576172,
+      0.10861313343048096
+    ],
+    "final_separation": 0.10861313343048096,
+    "mean_separation": 0.06343722939491273,
+    "note": "Track B.1: Continuous input drive at every step. Stream A = nominal repeating pattern, Stream B = pattern with anomaly bytes. Separation = 1 - cos(state_A[\u03c4], state_B[\u03c4])."
+  },
+  "gate_a1": {
+    "all_finite": true,
+    "all_rms_in_range": true,
+    "all_entropy_below_threshold": true
+  },
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS"
+}
