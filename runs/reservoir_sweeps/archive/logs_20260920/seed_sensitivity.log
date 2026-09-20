@@ -1,0 +1,81 @@
+nohup: ignoring input
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-L38qOjgoSeqwKVrLTzq0KL
+Building image im-6Zw5heCkl5TElKsvcBLTOY
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 1.18s
+
+Built image im-6Zw5heCkl5TElKsvcBLTOY in 2.38s
+
+
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/sweep_seed_sen
+│   sitivity.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+└── 🔨 Created function run_seed_point.
+Seed sensitivity on epoch2_brain at cell {'carry_beta': 0.2, 'leak_lambda': 0.1, 'input_gain': 0.6}: seeds [0, 1, 2, 3, 42]
+{
+  "run_id": "20260920T113654Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00017,
+  "lag1": 0.9829025864601135,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 34.1379
+}
+{
+  "run_id": "20260920T113704Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.00015,
+  "lag1": 0.9837533235549927,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 45.6946
+}
+{
+  "run_id": "20260920T113704Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000159,
+  "lag1": 0.9832578301429749,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 46.5924
+}
+{
+  "run_id": "20260920T113706Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000162,
+  "lag1": 0.983241856098175,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 46.8572
+}
+{
+  "run_id": "20260920T113709Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000155,
+  "lag1": 0.9840814471244812,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 47.9591
+}
+
+Results -> /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/seed_sensitivity_epoch2_brain_20260920T113711Z.csv
+ seed | gate_a1                                |  mc_lag1 |        sep |     lag1
+------------------------------------------------------------------------------
+    0 | GATE_A1_NUMERICAL_STABILITY_PASS       |   0.9833 |    0.00016 |   0.9833
+    1 | GATE_A1_NUMERICAL_STABILITY_PASS       |   0.9838 |    0.00015 |   0.9838
+    2 | GATE_A1_NUMERICAL_STABILITY_PASS       |   0.9832 |    0.00016 |   0.9832
+    3 | GATE_A1_NUMERICAL_STABILITY_PASS       |   0.9829 |    0.00017 |   0.9829
+   42 | GATE_A1_NUMERICAL_STABILITY_PASS       |   0.9841 |    0.00015 |   0.9841
+
+mc_lag1 spread across seeds: 0.0012 (min 0.9829, max 0.9841)
+11.8(b) read: small spread -> the >p^2 memory excess is architectural (backbone), not bridge-seed luck.
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-L38qOjgoSeqwKVrLTzq0KL
