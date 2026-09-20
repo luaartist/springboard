@@ -1,0 +1,35 @@
+{
+  "sweep": "corridor_epoch2_brain_smoke",
+  "generated_at": "2026-09-20T09:46:27.701904+00:00",
+  "target": "epoch2_brain",
+  "grid": [
+    [
+      0.5,
+      0.35,
+      0.6
+    ]
+  ],
+  "results": [
+    {
+      "carry_beta": 0.5,
+      "leak_lambda": 0.35,
+      "input_gain": 0.6,
+      "pole": 0.825,
+      "target": "epoch2_brain",
+      "run_id": "20260920T094624Z_epoch2brain",
+      "norm_mode": "rms_only",
+      "gate_a1": "GATE_A1_NUMERICAL_STABILITY_PASS",
+      "final_separation": 0.00052,
+      "mean_separation": 0.0002482,
+      "lag1_cosine_mean": 0.5822991728782654,
+      "mc_lag1": 0.5822991728782654,
+      "mc_lag4": 0.9575204849243164,
+      "last_rms": 2.3499999046325684,
+      "elapsed_s": 47.0176,
+      "gpu": "cpu",
+      "params_source": null,
+      "mesh_w_op_norm": 1.0,
+      "error": ""
+    }
+  ]
+}
