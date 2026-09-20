@@ -1,0 +1,84 @@
+nohup: ignoring input
+✓ Initialized. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-YlXu3GFOT6WIP4qiuwE8Kt
+Building image im-8BHmSQOI64yFxdwOpWstyh
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 518.06ms
+
+Built image im-8BHmSQOI64yFxdwOpWstyh in 1.27s
+
+
+Building image im-I3Hn2wLNsu5y9ETFiiF3cQ
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 725.41ms
+
+Built image im-I3Hn2wLNsu5y9ETFiiF3cQ in 1.55s
+
+
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ai-conceptions/workspace/experiment/recurrent-d3-gatea1/task_floor_con
+│   firmation.py
+├── 🔨 Created mount modal_epoch2_brain_forward.py
+├── 🔨 Created mount poc_tph_forward.py
+├── 🔨 Created function run_floor_epoch2.
+└── 🔨 Created function run_floor_tph.
+11.8(c) task-floor confirmation: tph + epoch2_brain at edge cell (0.2, 0.1, 0.6), H=100, perturb@50, bar=0.9
+{
+  "run_id": "20260920T184814Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.262276,
+  "lag1": 0.9732705354690552
+}
+{
+  "run_id": "20260920T184819Z_poc_tph",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.262844,
+  "lag1": 0.9732705354690552
+}
+{
+  "run_id": "20260920T185039Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000431,
+  "lag1": 0.958235502243042,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 129.131
+}
+Container terminated due to preemption. Your Function will be restarted with the same input. For more details, see https://modal.com/docs/guide/preemption
+{
+  "run_id": "20260920T185332Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000431,
+  "lag1": 0.958235502243042,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 141.5074
+}
+{
+  "run_id": "20260920T185529Z_epoch2brain",
+  "gate_a1_status": "GATE_A1_NUMERICAL_STABILITY_PASS",
+  "final_separation": 0.000471,
+  "lag1": 0.958235502243042,
+  "encoder_mode": "epoch2_20block_real",
+  "coord_adapter": "documented_1536_to_729",
+  "elapsed_s": 112.9303
+}
+
+Results -> /home/ai-conceptions/workspace/springboard/runs/reservoir_sweeps/task_floor_confirmation_20260920T185532Z.csv
+
+target         | recSteps | accTrain |  accPre | accWINDOW | accPost | sepTrough | verdict
+--------------------------------------------------------------------------------------------
+tph            |       31 |   1.0000 |  1.0000 |    1.0000 |  1.0000 |    0.1580 | FLOOR CONFIRMED (tph >= 0.90)
+epoch2_brain   |       17 |   1.0000 |  1.0000 |    1.0000 |  1.0000 |    0.0010 | not gated (contrast arm)
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/wallacelebrun/main/ap-YlXu3GFOT6WIP4qiuwE8Kt

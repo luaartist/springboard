@@ -1,0 +1,49 @@
+{
+  "sweep": "task_floor_confirmation_11_8c",
+  "generated_at": "2026-09-20T18:55:32.707663+00:00",
+  "protocol": "research/TASK_FLOOR_CONFIRMATION_PROTOCOL_20260920.md v1",
+  "results": [
+    {
+      "target": "tph",
+      "carry_beta": 0.2,
+      "leak_lambda": 0.1,
+      "input_gain": 0.6,
+      "horizon": 100,
+      "perturb_at": 50,
+      "pass_bar": 0.9,
+      "gate_a1_clean": "GATE_A1_NUMERICAL_STABILITY_PASS",
+      "gate_a1_perturbed": "GATE_A1_NUMERICAL_STABILITY_PASS",
+      "recovery_steps": 31,
+      "acc_clean_train_window": 1.0,
+      "acc_pre_window": 1.0,
+      "acc_recovery_window": 1.0,
+      "acc_post_recovery": 1.0,
+      "sep_trough_window": 0.158014,
+      "final_separation_perturbed": 0.262844,
+      "n_train": 280,
+      "error": "",
+      "floor_confirmed": true
+    },
+    {
+      "target": "epoch2_brain",
+      "carry_beta": 0.2,
+      "leak_lambda": 0.1,
+      "input_gain": 0.6,
+      "horizon": 100,
+      "perturb_at": 50,
+      "pass_bar": 0.9,
+      "gate_a1_clean": "GATE_A1_NUMERICAL_STABILITY_PASS",
+      "gate_a1_perturbed": "GATE_A1_NUMERICAL_STABILITY_PASS",
+      "recovery_steps": 17,
+      "acc_clean_train_window": 1.0,
+      "acc_pre_window": 1.0,
+      "acc_recovery_window": 1.0,
+      "acc_post_recovery": 1.0,
+      "sep_trough_window": 0.00105,
+      "final_separation_perturbed": 0.000471,
+      "n_train": 280,
+      "error": "",
+      "floor_confirmed": false
+    }
+  ]
+}
