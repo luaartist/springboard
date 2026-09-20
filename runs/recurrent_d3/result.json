@@ -1,5 +1,5 @@
 {
-  "run_id": "20260919T211606Z_2f3b0818",
+  "run_id": "20260920T034224Z_60816e98",
   "status": "COMPLETED",
   "steps": [
     {
@@ -26,11 +26,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.219810485839844
+        "entropy": 4.274460315704346
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.28869684571431886
+        "advance": 0.27948491629373506
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -59,11 +59,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.191477298736572
+        "entropy": 4.323544502258301
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.2934727676248291
+        "advance": 0.2712111474032758
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -92,11 +92,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.115678787231445
+        "entropy": 4.087485313415527
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.306249578456661
+        "advance": 0.311001949901499
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -125,11 +125,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.01154899597168
+        "entropy": 4.138619899749756
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.3238019896909393
+        "advance": 0.302382559842471
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -158,11 +158,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.038860321044922
+        "entropy": 3.9054369926452637
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.31919831572560187
+        "advance": 0.3416885281805062
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -190,12 +190,12 @@
           729
         ],
         "finite": true,
-        "rms": 2.3499999046325684,
-        "entropy": 3.983485698699951
+        "rms": 2.3500001430511475,
+        "entropy": 4.015458106994629
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.328532418210424
+        "advance": 0.3231430589142119
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -224,11 +224,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.057753086090088
+        "entropy": 3.854536294937134
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.31601369797679557
+        "advance": 0.35026849331321264
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -257,11 +257,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.056142807006836
+        "entropy": 3.982382297515869
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.31628513115964596
+        "advance": 0.3287184106253237
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -290,11 +290,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.127767086029053
+        "entropy": 3.8983583450317383
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.3042119407254076
+        "advance": 0.34288172498222835
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -323,11 +323,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.120819091796875
+        "entropy": 3.9817633628845215
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.3053831142247604
+        "advance": 0.32882273999202183
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -356,11 +356,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.219810485839844
+        "entropy": 4.274460315704346
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.28869684571431886
+        "advance": 0.27948491629373506
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -389,11 +389,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.191477298736572
+        "entropy": 4.323544502258301
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.2934727676248291
+        "advance": 0.2712111474032758
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -422,11 +422,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.379138946533203
+        "entropy": 4.350772380828857
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.2618399911141025
+        "advance": 0.2666215394157291
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -455,11 +455,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.464794158935547
+        "entropy": 4.349813938140869
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.2474017069856458
+        "advance": 0.26678309721778104
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -488,11 +488,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.33383321762085
+        "entropy": 4.293756484985352
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.2694768525302037
+        "advance": 0.2762322995894382
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -521,11 +521,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.194026947021484
+        "entropy": 4.314457416534424
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.29304299172056447
+        "advance": 0.27274289219616366
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -553,12 +553,12 @@
           729
         ],
         "finite": true,
-        "rms": 2.3499999046325684,
-        "entropy": 4.369565010070801
+        "rms": 2.3500001430511475,
+        "entropy": 4.363163948059082
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.26345380084027137
+        "advance": 0.26453278190233387
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -587,11 +587,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.467438220977783
+        "entropy": 4.47869873046875
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.24695601643222376
+        "advance": 0.24505791320065318
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -619,12 +619,12 @@
           729
         ],
         "finite": true,
-        "rms": 2.3499999046325684,
-        "entropy": 4.438246726989746
+        "rms": 2.3500001430511475,
+        "entropy": 4.397375583648682
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.25187661697143726
+        "advance": 0.25876597213923824
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -653,11 +653,11 @@
         ],
         "finite": true,
         "rms": 2.3499999046325684,
-        "entropy": 4.304408073425293
+        "entropy": 4.326941013336182
       },
       "jev_advisory": {
         "evaluation": "stable_ground",
-        "advance": 0.2744368378072308
+        "advance": 0.2706386219186907
       },
       "fallback_action": "proceed_as_advised",
       "perturbed": false
@@ -675,6 +675,8 @@
     "has_reservoir_update": true,
     "has_compute_fading": true,
     "sidecar_loaded": false,
+    "sidecar_resolved_path": null,
+    "sidecar_loaded_from": null,
     "params_at_start": {
       "CARRY_BETA": 0.35,
       "INPUT_GAIN": 0.6,
@@ -689,13 +691,13 @@
     "LEAK_LAMBDA": 0.35,
     "NORM_MODE": "rms_only"
   },
-  "elapsed_s": 26.313263305999996,
+  "elapsed_s": 9.817660471,
   "fading_memory_diagnostics": {
-    "lag1_cosine_mean": 0.9593647216495714,
-    "memory_capacity_lag_1": 0.061323815025389194,
-    "memory_capacity_lag_2": 0.05798046730665697,
-    "memory_capacity_lag_3": 0.05927496233626323,
-    "memory_capacity_lag_4": 0.05931191754643805
+    "lag1_cosine_mean": 0.9591793135592812,
+    "memory_capacity_lag_1": 0.059326024627999255,
+    "memory_capacity_lag_2": 0.06003193888399336,
+    "memory_capacity_lag_3": 0.05631388176013442,
+    "memory_capacity_lag_4": 0.06172490702010691
   },
   "b1": {
     "stream_a": [
@@ -725,17 +727,17 @@
     "separation_by_step": [
       0.0,
       0.0,
-      0.04352414608001709,
-      0.09024250507354736,
-      0.06926083564758301,
-      0.058856844902038574,
-      0.14077222347259521,
-      0.22391819953918457,
-      0.1683034896850586,
-      0.135775625705719
+      0.0430331826210022,
+      0.09067738056182861,
+      0.06931561231613159,
+      0.05920112133026123,
+      0.14040696620941162,
+      0.22484421730041504,
+      0.1686103343963623,
+      0.13646113872528076
     ],
-    "final_separation": 0.135775625705719,
-    "mean_separation": 0.09306538701057435,
+    "final_separation": 0.13646113872528076,
+    "mean_separation": 0.09325499534606933,
     "note": "Track B.1: Continuous input drive at every step. Stream A = nominal repeating pattern, Stream B = pattern with anomaly bytes. Separation = 1 - cos(state_A[\u03c4], state_B[\u03c4])."
   },
   "gate_a1": {
