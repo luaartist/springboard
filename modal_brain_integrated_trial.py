@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import modal
 
-ROOT = Path('/home/ai-conceptions/workspace/springboard')
+ROOT = Path(__file__).resolve().parent
 app = modal.App('springboard-integrated-brain-trial')
 image = modal.Image.debian_slim(python_version='3.11').pip_install(
     'torch==2.4.1', 'numpy==1.26.4', 'safetensors==0.4.5', 'transformers==4.44.2')

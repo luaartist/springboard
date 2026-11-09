@@ -15,7 +15,7 @@ from pathlib import Path
 
 import modal
 
-ROOT = Path('/home/ai-conceptions/workspace/springboard')
+ROOT = Path(__file__).resolve().parent
 VOLUME = modal.Volume.from_name('Quantum_Mesh', create_if_missing=False)
 IMAGE = (modal.Image.debian_slim(python_version='3.11')
          .pip_install('torch==2.5.1',
